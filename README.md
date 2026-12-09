@@ -4,4 +4,17 @@
 
 [See the spacer example and a manual Blender method](https://part-stretch-free.pages.dev/spacer). If you try the editor on your own part, please check the exported dimensions in your slicer before printing. You can tell us what worked or what did not through the editor's feedback controls.
 
+## Practice: lengthen a bracket without changing its screw holes
+
+[Download the practice STL](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/mounting-hole-spacing.stl) (20 KB) and open it with **Choose a file** in [Part Stretch](https://part-stretch-free.pages.dev/). The original is 60 × 16 × 4 mm. It has two 6 mm round holes 40 mm apart, with centers at X = 7 and X = 47 mm.
+
+1. Confirm the original size. Choose **Choose stretch region**, select **Across (X)** and choose **Enter exact positions**. Set the start and end to 51 and 57 mm.
+2. Enter 10 mm in **Change by**. Use **Drop an Anchor** and **Keep start end fixed**. The overall length should be 70 mm, with both holes unchanged and still 40 mm apart.
+3. Download the edited model and check the length, hole diameter and center spacing in your slicer.
+4. Reopen the original practice STL and repeat with the band from 20 to 30 mm instead. The overall length should again be 70 mm, but the holes should now be 50 mm apart.
+
+These dimensions and the exported geometry were checked with the native editing engine on the synthetic model. The hosted browser journey and physical print have not been verified for this exact practice file. See the [mounting-hole guide and free manual Blender alternative](https://part-stretch-free.pages.dev/resize-stl-keep-holes) for choosing a band on your own part. If both methods leave important features crossing the band, use a CAD or more selective mesh edit.
+
+The [OpenSCAD source](qa/examples/mounting-hole-spacing.scad) generates this original model. It contains no third-party or personal data.
+
 This repository contains browser quality-assurance source using synthetic test models only. It is not the editor source repository. Do not add private or third-party models or personal information to the test repository.
