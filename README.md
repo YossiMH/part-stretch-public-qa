@@ -10,6 +10,8 @@
 
 [Practice: shorten an L-shaped support from 50 mm to 45 mm, with original STL and actual reference export](qa/examples/shorten-support.md).
 
+[Practice: lengthen a tapered part without inserting a flat section](qa/examples/stretch-a-taper.md).
+
 ## Practice: lengthen a bracket without changing its screw holes
 
 [Download the practice STL](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/mounting-hole-spacing.stl) (20 KB) and open it with **Choose a file** in [Part Stretch](https://part-stretch-free.pages.dev/). The original is 60 × 16 × 4 mm. It has two 6 mm round holes 40 mm apart, with centers at X = 7 and X = 47 mm.

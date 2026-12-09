@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 432" role="img" aria-labelledby="title desc">
+<title id="title">Three same-scale top views of a tapered bar</title>
+<desc id="desc">Original 40 millimeter taper; a 50 millimeter bar with the central band extended from 20 to 30 millimeters; and a 50 millimeter bar with a flat 10 millimeter portion inserted at the midpoint.</desc>
+<rect width="620" height="432" rx="12" fill="#f8fafc"/>
+<g font-family="system-ui,sans-serif" font-size="14" fill="#172b3b">
+<text x="24" y="25" font-weight="700">Original · 40 mm</text>
+<polygon points="80,37 280,62 280,112 80,137" fill="#cad8e3" stroke="#40586b" stroke-width="2"/>
+<polygon points="130,43.25 230,55.75 230,118.25 130,130.75" fill="#a9d9db" stroke="#247b80"/>
+<text x="350" y="82">Region: 10–30 mm</text>
+<text x="24" y="165" font-weight="700">Continuous stretch · 50 mm</text>
+<polygon points="80,177 130,183.25 280,195.75 330,202 330,252 280,258.25 130,270.75 80,277" fill="#cad8e3" stroke="#40586b" stroke-width="2"/>
+<polygon points="130,183.25 280,195.75 280,258.25 130,270.75" fill="#a9d9db" stroke="#247b80"/>
+<text x="350" y="218">Longer, gentler slope</text><text x="350" y="239" font-size="12">Region now 10–40 mm</text>
+<text x="24" y="305" font-weight="700">Cut-plane insertion · 50 mm</text>
+<polygon points="80,317 180,329.5 230,329.5 330,342 330,392 230,404.5 180,404.5 80,417" fill="#cad8e3" stroke="#40586b" stroke-width="2"/>
+<rect x="180" y="329.5" width="50" height="75" fill="#f1d5a8" stroke="#996c35"/>
+<text x="350" y="358">Constant-width insertion</text><text x="350" y="379" font-size="12">10 mm added at midpoint</text>
+</g>
+</svg>
