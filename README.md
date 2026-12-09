@@ -4,6 +4,8 @@
 
 [See the spacer example and a manual Blender method](https://part-stretch-free.pages.dev/spacer). If you try the editor on your own part, please check the exported dimensions in your slicer before printing. You can tell us what worked or what did not through the editor's feedback controls or [our public request for real STL trials](https://github.com/YossiMH/part-stretch-public-qa/issues/1). Please don't share private files or personal details in the public thread.
 
+[Worked example: lengthen an L-bracket while preserving both screw holes and its diagonal brace](qa/examples/bambu-bracket.md). This uses measurements from the original mesh in a Bambu Studio help thread.
+
 ## Practice: lengthen a bracket without changing its screw holes
 
 [Download the practice STL](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/mounting-hole-spacing.stl) (20 KB) and open it with **Choose a file** in [Part Stretch](https://part-stretch-free.pages.dev/). The original is 60 × 16 × 4 mm. It has two 6 mm round holes 40 mm apart, with centers at X = 7 and X = 47 mm.
