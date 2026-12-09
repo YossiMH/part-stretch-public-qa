@@ -8,12 +8,22 @@
 
 [Download the practice STL](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/mounting-hole-spacing.stl) (20 KB) and open it with **Choose a file** in [Part Stretch](https://part-stretch-free.pages.dev/). The original is 60 × 16 × 4 mm. It has two 6 mm round holes 40 mm apart, with centers at X = 7 and X = 47 mm.
 
+![Same-scale views of the two edits. A band after both holes keeps the centers 40 mm apart; a band between them increases the spacing to 50 mm. The holes remain 6 mm.](qa/examples/mounting-hole-spacing.svg)
+
 1. Confirm the original size. Choose **Choose stretch region**, select **Across (X)** and choose **Enter exact positions**. Set the start and end to 51 and 57 mm.
 2. Enter 10 mm in **Change by**. Use **Drop an Anchor** and **Keep start end fixed**. The overall length should be 70 mm, with both holes unchanged and still 40 mm apart.
 3. Download the edited model and check the length, hole diameter and center spacing in your slicer.
 4. Reopen the original practice STL and repeat with the band from 20 to 30 mm instead. The overall length should again be 70 mm, but the holes should now be 50 mm apart.
 
-These dimensions and the exported geometry were checked with the native editing engine on the synthetic model. The hosted browser journey and physical print have not been verified for this exact practice file. See the [mounting-hole guide and free manual Blender alternative](https://part-stretch-free.pages.dev/resize-stl-keep-holes) for choosing a band on your own part. If both methods leave important features crossing the band, use a CAD or more selective mesh edit.
+Use these measured values to check your export:
+
+| Stretch band | Overall dimensions (mm) | Hole diameter | Center spacing |
+| --- | --- | --- | --- |
+| Original | 60 × 16 × 4 | 6 mm | 40 mm |
+| 51–57 mm | 70 × 16 × 4 | 6 mm | 40 mm |
+| 20–30 mm | 70 × 16 × 4 | 6 mm | 50 mm |
+
+The WebAssembly editing engine from the published editor was tested outside a browser with the exact downloadable practice STL. Both exported files were reopened and measured. Every triangle edge belonged to exactly two triangles, and all 48 points on each upper hole rim matched the original hole shape within 0.0001 mm after accounting for translation. The native engine also passed a separately generated bracket test. The full hosted browser journey and a physical print have not been verified for this exact practice file. See the [mounting-hole guide and free manual Blender alternative](https://part-stretch-free.pages.dev/resize-stl-keep-holes) for choosing a band on your own part. If both methods leave important features crossing the band, use a CAD or more selective mesh edit.
 
 The [OpenSCAD source](qa/examples/mounting-hole-spacing.scad) generates this original model. It contains no third-party or personal data.
 

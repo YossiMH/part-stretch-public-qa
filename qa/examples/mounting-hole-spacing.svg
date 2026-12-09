@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 418" role="img" aria-labelledby="title desc">
+  <title id="title">Two ways to lengthen a bracket by 10 millimeters</title>
+  <desc id="desc">Each bracket is drawn to the same scale, viewed from above. A band past both holes lengthens the right end while their centers remain 40 millimeters apart. A band between the holes increases their center spacing to 50 millimeters. Both holes remain 6 millimeters in diameter. The left end stays fixed.</desc>
+  <defs>
+    <pattern id="band" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#d6eaf7"/><path d="M0 6L6 0" stroke="#4b89b5" stroke-width="1"/></pattern>
+    <g id="hole"><circle r="12" fill="#ffffff" stroke="#243648" stroke-width="1.5"/><path d="M-4 0H4M0-4V4" stroke="#637889" stroke-width="1"/></g>
+  </defs>
+  <rect width="760" height="418" rx="12" fill="#f7f9fb"/>
+  <g font-family="system-ui, sans-serif" fill="#243648" font-size="14">
+    <text x="24" y="29" font-size="19" font-weight="700">Keep the holes the same size</text>
+    <text x="24" y="50">Top view · same scale · left end fixed · each hole Ø6 mm</text>
+    <text x="36" y="82" font-weight="600">Before · 60 mm</text>
+    <text x="408" y="82" font-weight="600">After · 70 mm</text>
+    <text x="36" y="106" font-size="13">Keep 40 mm center spacing: band X = 51–57 mm</text>
+    <g transform="translate(36 116)"><rect width="240" height="64" fill="#dfe6ec" stroke="#243648"/><rect x="204" width="24" height="64" fill="url(#band)"/><path d="M204 0V64M228 0V64" stroke="#326b93"/><use href="#hole" x="28" y="32"/><use href="#hole" x="188" y="32"/><path d="M28 70V84M188 70V84M28 78H188" stroke="#637889"/><text x="108" y="96" text-anchor="middle" font-weight="600">40 mm</text></g>
+    <text x="328" y="153" font-weight="600" text-anchor="middle">+10 →</text>
+    <g transform="translate(408 116)"><rect width="280" height="64" fill="#dfe6ec" stroke="#243648"/><rect x="204" width="64" height="64" fill="url(#band)"/><path d="M204 0V64M268 0V64" stroke="#326b93"/><use href="#hole" x="28" y="32"/><use href="#hole" x="188" y="32"/><path d="M28 70V84M188 70V84M28 78H188" stroke="#637889"/><text x="108" y="96" text-anchor="middle" font-weight="600">40 mm</text></g>
+    <path d="M24 228H736" stroke="#ccd6df"/>
+    <text x="36" y="252" font-size="13">Increase center spacing: band X = 20–30 mm</text>
+    <g transform="translate(36 262)"><rect width="240" height="64" fill="#dfe6ec" stroke="#243648"/><rect x="80" width="40" height="64" fill="url(#band)"/><path d="M80 0V64M120 0V64" stroke="#326b93"/><use href="#hole" x="28" y="32"/><use href="#hole" x="188" y="32"/><path d="M28 70V84M188 70V84M28 78H188" stroke="#637889"/><text x="108" y="96" text-anchor="middle" font-weight="600">40 mm</text></g>
+    <text x="328" y="299" font-weight="600" text-anchor="middle">+10 →</text>
+    <g transform="translate(408 262)"><rect width="280" height="64" fill="#dfe6ec" stroke="#243648"/><rect x="80" width="80" height="64" fill="url(#band)"/><path d="M80 0V64M160 0V64" stroke="#326b93"/><use href="#hole" x="28" y="32"/><use href="#hole" x="228" y="32"/><path d="M28 70V84M228 70V84M28 78H228" stroke="#637889"/><text x="128" y="96" text-anchor="middle" font-weight="600">50 mm</text></g>
+    <rect x="36" y="382" width="18" height="18" fill="url(#band)" stroke="#326b93"/><text x="62" y="396">Selected stretch band</text><text x="408" y="396">Width 16 mm · height 4 mm (unchanged)</text>
+  </g>
+</svg>
