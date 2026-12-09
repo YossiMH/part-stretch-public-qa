@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="274" viewBox="0 0 660 274" role="img" aria-labelledby="title desc">
+<title id="title">Lengthen only the straight middle by 12 mm</title>
+<desc id="desc">The original 36 mm part has a flared left end and offset right end. The selected X band from 12 to 24 mm becomes a 24 mm span. The new part is 48 mm long and both ends retain their outlines.</desc>
+<rect width="660" height="274" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#20252a" font-size="15">
+<text x="44" y="24" font-weight="bold">Before: 36 mm</text>
+<text x="44" y="151" font-weight="bold">After: 48 mm</text>
+</g>
+<g fill="#dce2e6" stroke="#58636b" stroke-width="1.7" stroke-linejoin="round">
+<path d="M44 91 L124 61 L324 61 L364 21 L404 21 L404 -19 L344 -19 L304 21 L124 21 L44 -9 Z" transform="translate(0 47)"/>
+<path d="M44 91 L124 61 L444 61 L484 21 L524 21 L524 -19 L464 -19 L424 21 L124 21 L44 -9 Z" transform="translate(0 174)"/>
+</g>
+<g fill="#e0a350" fill-opacity=".65" stroke="#a7601a" stroke-width="1.5" stroke-dasharray="5 3">
+<rect x="164" y="68" width="120" height="40"/>
+<rect x="164" y="195" width="240" height="40"/>
+</g>
+<g fill="#20252a" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">
+<text x="224" y="92">12 mm</text>
+<text x="284" y="219">24 mm</text>
+</g>
+<g stroke="#58636b" stroke-width="1.4" fill="none">
+<path d="M44 113 V124 M404 113 V124 M44 120 H404"/>
+<path d="M44 240 V251 M524 240 V251 M44 247 H524"/>
+</g>
+<g fill="#20252a" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">
+<text x="224" y="135">36 mm overall</text>
+<text x="284" y="263">48 mm overall</text>
+</g>
+<g fill="#58636b" font-family="Arial,sans-serif" font-size="12"><text x="430" y="55">Both ends retain</text><text x="430" y="71">their original shape.</text></g>
+</svg>
