@@ -1,30 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="660" height="274" viewBox="0 0 660 274" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="274" viewBox="0 0 590 274" role="img" aria-labelledby="title desc">
 <title id="title">Lengthen only the straight middle by 12 mm</title>
 <desc id="desc">The original 36 mm part has a flared left end and offset right end. The selected X band from 12 to 24 mm becomes a 24 mm span. The new part is 48 mm long and both ends retain their outlines.</desc>
-<rect width="660" height="274" fill="#fff"/>
-<g font-family="Arial,sans-serif" fill="#20252a" font-size="15">
-<text x="44" y="24" font-weight="bold">Before: 36 mm</text>
-<text x="44" y="151" font-weight="bold">After: 48 mm</text>
+<rect width="590" height="274" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#20252a" font-size="15" font-weight="bold">
+<text x="48" y="20">Before: 36 mm</text>
+<text x="48" y="146">After: 48 mm</text>
 </g>
-<g fill="#dce2e6" stroke="#58636b" stroke-width="1.7" stroke-linejoin="round">
-<path d="M44 91 L124 61 L324 61 L364 21 L404 21 L404 -19 L344 -19 L304 21 L124 21 L44 -9 Z" transform="translate(0 47)"/>
-<path d="M44 91 L124 61 L444 61 L484 21 L524 21 L524 -19 L464 -19 L424 21 L124 21 L44 -9 Z" transform="translate(0 174)"/>
+<g fill="#dce2e6" stroke="#58636b" stroke-width="1.5" stroke-linejoin="round">
+<path d="M48 107 L104 86 L244 86 L272 58 L300 58 L300 30 L258 30 L230 58 L104 58 L48 37 Z"/>
+<path d="M48 233 L104 212 L328 212 L356 184 L384 184 L384 156 L342 156 L314 184 L104 184 L48 163 Z"/>
 </g>
-<g fill="#e0a350" fill-opacity=".65" stroke="#a7601a" stroke-width="1.5" stroke-dasharray="5 3">
-<rect x="164" y="68" width="120" height="40"/>
-<rect x="164" y="195" width="240" height="40"/>
-</g>
-<g fill="#20252a" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">
-<text x="224" y="92">12 mm</text>
-<text x="284" y="219">24 mm</text>
-</g>
-<g stroke="#58636b" stroke-width="1.4" fill="none">
-<path d="M44 113 V124 M404 113 V124 M44 120 H404"/>
-<path d="M44 240 V251 M524 240 V251 M44 247 H524"/>
+<g fill="#e0a350" fill-opacity=".65" stroke="#a7601a" stroke-width="1.5" stroke-dasharray="4 3">
+<rect x="132" y="58" width="84" height="28"/>
+<rect x="132" y="184" width="168" height="28"/>
 </g>
 <g fill="#20252a" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">
-<text x="224" y="135">36 mm overall</text>
-<text x="284" y="263">48 mm overall</text>
+<text x="174" y="76">12 mm</text>
+<text x="216" y="202">24 mm</text>
 </g>
-<g fill="#58636b" font-family="Arial,sans-serif" font-size="12"><text x="430" y="55">Both ends retain</text><text x="430" y="71">their original shape.</text></g>
+<g stroke="#58636b" stroke-width="1.3" fill="none">
+<path d="M48 112 V120 M300 112 V120 M48 116 H300"/>
+<path d="M48 238 V246 M384 238 V246 M48 242 H384"/>
+</g>
+<g fill="#20252a" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">
+<text x="174" y="133">36 mm overall</text>
+<text x="216" y="259">48 mm overall</text>
+</g>
+<g fill="#58636b" font-family="Arial,sans-serif" font-size="13">
+<text x="405" y="72">The flared end stays fixed.</text>
+<text x="405" y="90">The bent end moves 12 mm.</text>
+<text x="405" y="108">Both retain their outlines.</text>
+</g>
 </svg>
