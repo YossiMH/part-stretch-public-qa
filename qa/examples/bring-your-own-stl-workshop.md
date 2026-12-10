@@ -1,0 +1,36 @@
+# Bring your own STL: lengthen a part without resizing its features
+
+A free 30-minute activity for a 3D printing club or makerspace, from the Part Stretch project. Participants bring an existing STL that needs a different length but has holes, tabs or other features they want to retain. Everyone works on their own device; no account, fee or physical print is required.
+
+## Before the session
+
+Ask each participant to bring a copy of an STL they already need to change, along with the target dimension and one or two dimensions that must stay the same. A spacer, enclosure, non-load-bearing bracket or simple holder with a plain section is a good candidate. Avoid safety-critical parts. If someone only has a 3MF print project, [export the intended object as a separate STL first](3mf-to-stretched-stl.md).
+
+Have a slicer with a measurement tool available. Keep the original file unmodified. If a participant has no suitable part, they can use the practice STL below, but that is a demonstration rather than a trial on their own model.
+
+## Run the activity
+
+| Time | What to do |
+| --- | --- |
+| 0–5 min | Show the [two-hole practice bracket](../../README.md#practice-lengthen-a-bracket-without-changing-its-screw-holes). It starts at 60 mm with two nominal 6 mm holes 40 mm apart. A 10 mm edit after both holes leaves that spacing at 40 mm; the same edit between them changes it to 50 mm. |
+| 5–10 min | Each participant opens their original part in their slicer, records its current length, and measures the features they need to preserve. Identify a band that is clear of those features. |
+| 10–20 min | [Open Part Stretch](https://part-stretch-free.pages.dev/), choose **Choose a file**, then **Choose stretch region**. Pick X, Y or Z along the desired length. Put the whole band in the selected section and enter the difference in **Change by**. Use **Drop an Anchor** if one end must stay fixed. Download the edited STL. |
+| 20–25 min | Reopen the downloaded STL as a new object at 100% scale. Compare the same dimensions with the original. Check holes, mating faces, threads, wall thickness and spacing as appropriate. |
+| 25–30 min | Discuss which models worked and which did not. If a protected feature crosses every possible band, try a more selective mesh edit or use the original CAD model. |
+
+The band changes everything it crosses, even if a second object is in the file. Features on opposite sides can move relative to each other. The [measurement guide](3mf-to-stretched-stl.md#check-the-length-hole-size-and-hole-spacing-in-the-slicer) explains how to check those differences. For a free manual alternative, use [the Blender steps](https://part-stretch-free.pages.dev/spacer). Both approaches require checking the edited geometry before printing; neither establishes printed fit or strength.
+
+## Optional feedback
+
+Participants who tried their own STL can each send a short report, even if the edit failed. No model, filename, screenshots, contact list or account is needed. Please do not collect other people's personal information or submit practice-model results as own-file trials. Feedback and anonymous usage counts are optional and do not affect access to the editor.
+
+Copy these questions:
+
+- What did you want to change? What were the original and target dimensions?
+- What features and dimensions needed to stay the same?
+- Did you open your own STL and attempt the edit? Did you get a downloadable result?
+- What dimensions did you measure in the exported STL, or where did you get stuck?
+
+Send the answers to [part-stretch@eager-olive.primitive.email](mailto:part-stretch@eager-olive.primitive.email?subject=My%20Part%20Stretch%20trial) or [leave a reply on the public trial thread](https://github.com/YossiMH/part-stretch-public-qa/issues/1). Share only details you are comfortable sharing. An organizer can share this page with the group; participants can respond individually if they wish.
+
+The session outline has not been run with a makerspace group. The practice bracket's expected measurements come from digital geometry checks documented in the linked example.

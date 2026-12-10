@@ -12,6 +12,8 @@ Everything crossing the band changes, even if it belongs to another part of the 
 
 We would like to hear what happens with real parts, including failed edits. [Tell us what you tried](https://github.com/YossiMH/part-stretch-public-qa/issues/1), or [email us](mailto:part-stretch@eager-olive.primitive.email?subject=My%20Part%20Stretch%20trial). You do not need to send your STL or create an account.
 
+[Running a 3D printing club or makerspace session? Use this 30-minute bring-your-own-STL activity](qa/examples/bring-your-own-stl-workshop.md).
+
 **A test of the live editor (December 8, 2026):** We opened a Prusa Mendel belt clamp from disk, chose the middle third along X, added 4 mm and downloaded the STL. The overall length grew from 28 to 32 mm, and the distance between mounting-hole centers grew from 18 to 22 mm. At three heights through the reopened STL, the full contours of both holes matched the original contours after translating the holes 2 mm in opposite directions. We checked digital geometry in Chrome; we have not printed this modification or tested its strength.
 
 **A real example:** A Bambu Studio user needed to lengthen an existing L-bracket without turning its round screw holes into ovals. We used the original model to change the leg from 40 to 80 mm. Both nominal 6 mm holes and the diagonal brace retained their shapes and sizes in the reopened STL. [See where we placed the stretch region and what we measured](qa/examples/bambu-bracket.md). This was a local browser test on November 27, 2026, not a physical print or a test of the current hosted editor.
