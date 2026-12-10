@@ -2,6 +2,18 @@
 
 [Open Part Stretch](https://part-stretch-free.pages.dev/) to stretch or shorten one section of an existing STL model. Features completely outside the selected section retain their shape and size, though their spacing can change if they are on opposite sides of the section. Editing and downloading are free, and no account is required. Guest model processing stays on your device.
 
+## Try it on your own part
+
+1. [Open Part Stretch](https://part-stretch-free.pages.dev/) and select **Choose a file** to open your STL. Check its original dimensions.
+2. Select **Choose stretch region**, pick the direction you want to change, and put the band entirely in the area you want to lengthen or shorten. If the middle third along the suggested axis is clear of the features you want to preserve, use that shortcut. Enter the number of millimeters to add or subtract in **Change by**.
+3. Select **Download model**, then reopen the result in your slicer and check the length, hole diameters and any distances that matter for assembly.
+
+Everything crossing the band changes, even if it belongs to another part of the model. You can also use [the free manual Blender method](https://part-stretch-free.pages.dev/resize-stl-keep-holes) if you need more control.
+
+We would like to hear what happens with real parts, including failed edits. [Tell us what you tried](https://github.com/YossiMH/part-stretch-public-qa/issues/1), or [email us](mailto:part-stretch@eager-olive.primitive.email?subject=My%20Part%20Stretch%20trial). You do not need to send your STL or create an account.
+
+**A test of the live editor (December 8, 2026):** We opened a Prusa Mendel belt clamp from disk, chose the middle third along X, added 4 mm and downloaded the STL. The overall length grew from 28 to 32 mm, and the distance between mounting-hole centers grew from 18 to 22 mm. At three heights through the reopened STL, the full contours of both holes matched the original contours after translating the holes 2 mm in opposite directions. We checked digital geometry in Chrome; we have not printed this modification or tested its strength.
+
 **A real example:** A Bambu Studio user needed to lengthen an existing L-bracket without turning its round screw holes into ovals. We used the original model to change the leg from 40 to 80 mm. Both nominal 6 mm holes and the diagonal brace retained their shapes and sizes in the reopened STL. [See where we placed the stretch region and what we measured](qa/examples/bambu-bracket.md). This was a local browser test on November 27, 2026, not a physical print or a test of the current hosted editor.
 
 [See the spacer example and a manual Blender method](https://part-stretch-free.pages.dev/spacer). If you try the editor on your own part, please check the exported dimensions in your slicer before printing. You can [email us](mailto:part-stretch@eager-olive.primitive.email?subject=Part%20Stretch%20%E2%80%94%20my%20STL%20trial&body=What%20I%20wanted%20to%20change%3A%0A%0AWhat%20needed%20to%20stay%20the%20same%3A%0A%0AWhat%20happened%2C%20including%20any%20dimensions%20I%20checked%3A%0A%0AWhere%20I%20got%20stuck%3A%0A) (part-stretch@eager-olive.primitive.email), use the editor's feedback controls, or reply to [our public request for real STL trials](https://github.com/YossiMH/part-stretch-public-qa/issues/1). You do not need a GitHub account to email us. A few sentences about what you tried and what happened are enough; please don't attach private files or post personal details.
