@@ -20,6 +20,8 @@ We would like to hear what happens with real parts, including failed edits. [Tel
 
 [Starting with a 3MF project? Export one object from Bambu Studio, OrcaSlicer or PrusaSlicer, edit it, and return it to your print project](qa/examples/3mf-to-stretched-stl.md).
 
+[Several objects in one STL? Separate the intended part before stretching it](qa/examples/3mf-to-stretched-stl.md#edit-only-one-of-several-objects-in-an-stl).
+
 [How to check overall length, hole diameter and screw spacing in your slicer after an STL edit](qa/examples/3mf-to-stretched-stl.md#check-the-length-hole-size-and-hole-spacing-in-the-slicer).
 
 [Practice: shorten an L-shaped support from 50 mm to 45 mm, with original STL and actual reference export](qa/examples/shorten-support.md).

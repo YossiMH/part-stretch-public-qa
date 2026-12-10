@@ -16,6 +16,18 @@ Keep the original 3MF and work with a copy. A 3MF project can contain several mo
 
 Do not export the entire plate unless you really intend to edit all its objects. Do not rename a 3MF or export G-code as STL. If the model has a negative-volume modifier or a cut connector, check that its shape is actually present in the exported mesh; some slicer modifiers affect slicing without becoming part of that mesh.
 
+## Edit only one of several objects in an STL
+
+An STL can contain several disconnected meshes, such as a bracket and its matching cover. Part Stretch changes every triangle inside the band, including triangles from other meshes. Separate the object you need before opening it in the editor.
+
+1. Open the STL in a copy of your print project. In PrusaSlicer or Bambu Studio, select the imported model and choose **Split to objects** to separate disconnected meshes. In OrcaSlicer, use **Split to parts** if the imported object contains a single part with several meshes, then **Split to objects** to make those parts independent objects. See the [Prusa guide](https://help.prusa3d.com/article/split-to-objects-parts_1751), [Bambu Studio walkthrough](https://all3dp.com/1/print-big-parts-on-small-plates-how-to-split-your-stl-in-bambu-prusa-orca-cura-slicers/) and [OrcaSlicer documentation](https://github.com/OrcaSlicer/OrcaSlicer/wiki/prepare_object_set).
+2. Select only the object you intend to resize. Export it as its own STL using the commands above. Open that STL in Part Stretch and confirm that the preview contains the entire intended part and none of the other objects.
+3. Change its length, download it, and import the edited STL into your original project copy. Keep the other objects unchanged. Compare dimensions, positions and mating surfaces against the original assembly before removing or replacing the original object.
+
+Splitting by disconnected meshes can also separate geometry that belongs to the same physical part, such as an inner surface defining a cavity. If the split produces unexpected fragments, do not export one fragment by itself. Keep all surfaces of the intended part together or separate the model manually in a mesh editor. A connected object will not split into two pieces with **Split to objects**; cutting a connected model is a different operation.
+
+PrusaSlicer's **Split to objects** places the new objects on the print bed, so it can change their original relative positions. **Split to parts** keeps those positions. Keep the original project for reference and restore the placement of the edited object when necessary. These steps use the linked slicer documentation; the complete multi-object import, export and replacement sequence has not been tested here.
+
 ## Change the length
 
 1. Open the STL with **Choose a file**. Confirm the imported dimensions against the original in your slicer. If they do not match, resolve that before changing anything.
