@@ -36,6 +36,29 @@ Part Stretch edits along the file's X, Y or Z direction. Orbiting the view does 
 
 A rigid rotation preserves distances, so no resizing is needed in Blender. The part must still have a suitable band across its full width, and features that cross that band will change. This workaround does not provide an arbitrary-plane edit inside Part Stretch. Check the actual length, thickness, hole diameters and fit before printing. These instructions use the [Blender rotation manual](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/rotate.html) and [STL import/export manual](https://docs.blender.org/manual/en/5.3/files/import_export/stl.html); this complete Blender-to-editor round trip has not been run here.
 
+## Check the length, hole size and hole spacing in the slicer
+
+Measure the original STL before making the edit, then measure the downloaded STL the same way. Import each as a new object at its original scale; do not use a measurement from an object that is still scaled in the slicer. If the slicer offers to change the units or scale on import, resolve that against the original dimensions before comparing.
+
+- Check the three overall dimensions first. Only the chosen length should change if the part's length is along a file axis. Compare the same model orientation both times.
+- To check a round through-hole, look straight at its opening and select the rim of the cylindrical bore in the measurement tool, not a wider countersink or chamfer. If the tool recognizes a circle, note its diameter (twice the radius if only the radius is shown). If it doesn't recognize the circle, compare the same pairs of opposite vertices in two perpendicular directions on the original and edited mesh. Don't mistake a single diagonal or a chord for the diameter. If you cannot reliably select matching points, use a mesh or CAD measurement tool rather than guessing.
+- For two holes that must fit existing screws, select their centers, not the nearest edges of the two holes. Record the center-to-center distance and, if the direction matters, the distances along the relevant axes. If the tool only reports a distance between surfaces, it has not measured the center spacing.
+- Inspect the other features that matter: a brace, locating tab, slot, thickness, or a mating face. A correct overall length is not enough if any of those changed unintentionally.
+
+**Where to find the measurement tool:** In Bambu Studio or OrcaSlicer, select the object in Prepare and open the Measure tool (default shortcut **U** in OrcaSlicer). In PrusaSlicer, select the object and choose the measurement tool in the left toolbar. Avoid clicking the scale-to-measurement control while checking a dimension; it may resize the whole object. Some versions or complex meshes fail to recognize circles. OrcaSlicer 2.5.2 also fixed an issue where the measurement tool could report the wrong diameter on a non-uniformly scaled object. Check the actual exported STL, not the old scaled slicer instance.
+
+Here is what to look for on the [two-hole practice bracket](../../README.md#practice-lengthen-a-bracket-without-changing-its-screw-holes):
+
+| Measurement (mm) | Original | Band after both holes | Band between holes |
+| --- | ---: | ---: | ---: |
+| Overall length | 60 | 70 | 70 |
+| Nominal hole diameter (each) | 6 | 6 | 6 |
+| Hole center distance | 40 | 40 | 50 |
+
+Use the same method on your own file. If the desired length is correct but a hole changes, move the entire band away from the hole and try again from the original STL. If both holes should retain their spacing, keep them on the same side of the band. If there is no clear band that preserves the necessary geometry, use a more selective edit. Slicer measurements check the digital model; print a small fit test where needed. They do not predict the exact printed dimensions or the strength of the finished part.
+
+References: [PrusaSlicer measurement tool](https://help.prusa3d.com/article/measurement-tool_399451), [OrcaSlicer shortcuts](https://github.com/OrcaSlicer/OrcaSlicer/wiki/keyboard_shortcuts), [OrcaSlicer 2.5.2 measurement correction](https://github.com/OrcaSlicer/OrcaSlicer/wiki/release_2_5_2), [Bambu Studio measurement source](https://github.com/bambulab/BambuStudio/blob/2273faba1db5df289d62bb06884547c632bb9768/src/slic3r/GUI/Gizmos/GLGizmoMeasure.cpp). The practice numbers are from the existing digital geometry checks; this guide has not been exercised in all three slicers.
+
 ## Return to the original print project
 
 Import the edited STL into a copy of your original 3MF project. Compare the two models before removing the old one. Check the placement, orientation, wall thickness and important features, and restore any material, paint, support or other object-specific settings that did not carry over. Slice again and inspect the layers before printing. Do not assume the old printer settings or supports will still fit the changed shape.
