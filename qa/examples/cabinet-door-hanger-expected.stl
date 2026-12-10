@@ -1,0 +1,366 @@
+solid cabinet_door_hanger
+  facet normal -1 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 0 0 14
+      vertex 0 18 14
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 0 18 14
+      vertex 0 18 0
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 4 0 0
+      vertex 4 18 0
+      vertex 4 18 14
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 4 0 0
+      vertex 4 18 14
+      vertex 4 0 14
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 0 0
+      vertex 4 0 0
+      vertex 4 0 14
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 0 0
+      vertex 4 0 14
+      vertex 0 0 14
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 18 0
+      vertex 0 18 14
+      vertex 4 18 14
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 18 0
+      vertex 4 18 14
+      vertex 4 18 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 0 0 0
+      vertex 0 18 0
+      vertex 4 18 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 0 0 0
+      vertex 4 18 0
+      vertex 4 0 0
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0 0 14
+      vertex 0 0 34
+      vertex 0 18 34
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0 0 14
+      vertex 0 18 34
+      vertex 0 18 14
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 4 0 14
+      vertex 4 18 14
+      vertex 4 18 34
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 4 0 14
+      vertex 4 18 34
+      vertex 4 0 34
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 0 14
+      vertex 4 0 14
+      vertex 4 0 34
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 0 14
+      vertex 4 0 34
+      vertex 0 0 34
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 18 14
+      vertex 0 18 34
+      vertex 4 18 34
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 18 14
+      vertex 4 18 34
+      vertex 4 18 14
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0 0 34
+      vertex 0 0 38
+      vertex 0 18 38
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0 0 34
+      vertex 0 18 38
+      vertex 0 18 34
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 0 34
+      vertex 4 0 34
+      vertex 4 0 38
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 0 34
+      vertex 4 0 38
+      vertex 0 0 38
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 18 34
+      vertex 0 18 38
+      vertex 4 18 38
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 18 34
+      vertex 4 18 38
+      vertex 4 18 34
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 38
+      vertex 4 0 38
+      vertex 4 18 38
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 38
+      vertex 4 18 38
+      vertex 0 18 38
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 4 0 34
+      vertex 26 0 34
+      vertex 26 0 38
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 4 0 34
+      vertex 26 0 38
+      vertex 4 0 38
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 4 18 34
+      vertex 4 18 38
+      vertex 26 18 38
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 4 18 34
+      vertex 26 18 38
+      vertex 26 18 34
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 4 0 34
+      vertex 4 18 34
+      vertex 26 18 34
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 4 0 34
+      vertex 26 18 34
+      vertex 26 0 34
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 4 0 38
+      vertex 26 0 38
+      vertex 26 18 38
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 4 0 38
+      vertex 26 18 38
+      vertex 4 18 38
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 26 0 14
+      vertex 26 0 34
+      vertex 26 18 34
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 26 0 14
+      vertex 26 18 34
+      vertex 26 18 14
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 30 0 14
+      vertex 30 18 14
+      vertex 30 18 34
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 30 0 14
+      vertex 30 18 34
+      vertex 30 0 34
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 26 0 14
+      vertex 30 0 14
+      vertex 30 0 34
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 26 0 14
+      vertex 30 0 34
+      vertex 26 0 34
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 26 18 14
+      vertex 26 18 34
+      vertex 30 18 34
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 26 18 14
+      vertex 30 18 34
+      vertex 30 18 14
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 26 0 14
+      vertex 26 18 14
+      vertex 30 18 14
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 26 0 14
+      vertex 30 18 14
+      vertex 30 0 14
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 30 0 34
+      vertex 30 18 34
+      vertex 30 18 38
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 30 0 34
+      vertex 30 18 38
+      vertex 30 0 38
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 26 0 34
+      vertex 30 0 34
+      vertex 30 0 38
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 26 0 34
+      vertex 30 0 38
+      vertex 26 0 38
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 26 18 34
+      vertex 26 18 38
+      vertex 30 18 38
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 26 18 34
+      vertex 30 18 38
+      vertex 30 18 34
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 26 0 38
+      vertex 30 0 38
+      vertex 30 18 38
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 26 0 38
+      vertex 30 18 38
+      vertex 26 18 38
+    endloop
+  endfacet
+endsolid cabinet_door_hanger

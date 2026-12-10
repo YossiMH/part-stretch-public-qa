@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="270" viewBox="0 0 590 270" role="img" aria-labelledby="title desc">
+  <title id="title">Widening a cabinet-door hanger</title>
+  <desc id="desc">Same-scale side views. The left leg stays fixed. The clear gap increases from 18 to 22 millimeters, and both legs and the top remain 4 millimeters thick.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 Z" fill="#344454"/></marker>
+  </defs>
+  <rect width="590" height="270" fill="#fff"/>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="#182631" text-anchor="middle">
+    <text x="130" y="22" font-weight="600">Original</text>
+    <text x="411" y="22" font-weight="600">Expected</text>
+    <g stroke="#344454" stroke-width="1.5" fill="#e4e9ec">
+      <path d="M65 227 H85 V57 H175 V157 H195 V37 H65 Z"/>
+      <path d="M336 227 H356 V57 H466 V157 H486 V37 H336 Z"/>
+    </g>
+    <g fill="#b4def5" stroke="#17678c" stroke-dasharray="4 3">
+      <rect x="115" y="37" width="30" height="20"/>
+      <rect x="386" y="37" width="50" height="20"/>
+    </g>
+    <g stroke="#344454" marker-start="url(#arrow)" marker-end="url(#arrow)">
+      <path d="M90 107 H170"/>
+      <path d="M361 107 H461"/>
+    </g>
+    <text x="130" y="98">18 mm</text>
+    <text x="411" y="98">22 mm</text>
+    <g font-size="12" fill="#17678c">
+      <text x="130" y="72">6 mm band</text>
+      <text x="411" y="72">10 mm band</text>
+    </g>
+    <g font-size="12">
+      <text x="130" y="251">26 mm overall</text>
+      <text x="411" y="251">30 mm overall</text>
+      <text x="275" y="210">+4 mm along X →</text>
+      <text x="77" y="240" font-size="10">Fixed</text>
+      <text x="348" y="240" font-size="10">Fixed</text>
+    </g>
+  </g>
+</svg>

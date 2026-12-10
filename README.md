@@ -20,6 +20,8 @@
 
 [Practice: lengthen an electronics tray from 80 mm to 100 mm while preserving a cable notch and end wall thickness](qa/examples/cable-notch-tray.md).
 
+[Practice: widen a cabinet-door hanger from an 18 mm to a 22 mm clear opening without thickening its legs](qa/examples/cabinet-door-hanger.md).
+
 ## Practice: lengthen a bracket without changing its screw holes
 
 [Download the practice STL](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/mounting-hole-spacing.stl) (20 KB) and open it with **Choose a file** in [Part Stretch](https://part-stretch-free.pages.dev/). The original is 60 × 16 × 4 mm. It has two 6 mm round holes 40 mm apart, with centers at X = 7 and X = 47 mm.
