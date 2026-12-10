@@ -72,7 +72,16 @@ For a straight section on a Bambu Studio model, you can also stay in the slicer:
 
 ## Return to the original print project
 
-Import the edited STL into a copy of your original 3MF project. Compare the two models before removing the old one. Check the placement, orientation, wall thickness and important features, and restore any material, paint, support or other object-specific settings that did not carry over. Slice again and inspect the layers before printing. Do not assume the old printer settings or supports will still fit the changed shape.
+Keep a copy of the original 3MF. Import the edited STL as a separate object at 100% scale first, and compare it with the original object before removing anything.
+
+If the original object was scaled in the slicer, the exported STL may already include that scale. For example, a 40 mm model at 150% measures 60 mm. If you export it at 60 mm and edit it to 70 mm, applying 150% again makes it 105 mm. Check the dimensions of the STL when opening it in Part Stretch and again when returning it to the slicer. The same caution applies to rotation: do not apply a rotation twice.
+
+To retain object-specific settings, some slicers can replace an object's geometry instead of importing a new object:
+
+- **PrusaSlicer:** use [Reload from disk](https://help.prusa3d.com/article/reload-from-disk_120427) on the original object in your project copy and select the edited STL when prompted. This can retain associated settings and modifiers, but check any retained scale and painted features.
+- **Bambu Studio or OrcaSlicer:** if available for your object, try **Replace with STL** or the corresponding reload command in the context menu (in some OrcaSlicer versions, look under **More**). The command may be unavailable for assemblies or other object types. See the [Bambu community discussion](https://forum.bambulab.com/t/how-to-copy-support-settings-from-one-object-to-another/110565) and [OrcaSlicer menu notes](https://github.com/OrcaSlicer/OrcaSlicer/wiki/release_2_5_0_beta).
+
+Compare the replaced object's dimensions with the separate 100% import. Check the placement, orientation, wall thickness and important features, and restore any material, paint, support or other object-specific settings that did not carry over. Slice again and inspect the layers before printing. Do not assume the old printer settings or supports will still fit the changed shape. These replacement commands are documented by the linked sources; we have not tested them in every slicer version.
 
 For an example with measured numbers, see [the L-bracket edit](bambu-bracket.md) or [practice on a two-hole bracket](../../README.md#practice-lengthen-a-bracket-without-changing-its-screw-holes). Those examples establish digital geometry checks, not physical print strength or fit.
 
