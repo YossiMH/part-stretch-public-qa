@@ -33,4 +33,28 @@ Choose a band through a plain section of the base and side walls. Leave the conn
 
 Check the clearances against your actual electronics and cables before printing. This example does not establish tolerances, enclosure safety, cooling, or strength.
 
+## Lengthen a matching lid
+
+A case and a separate lid often need the same extra length, but they don't necessarily start at the same position in their respective STL files. Copying the same **Start** and **End** values into both files can put the stretch in the wrong place.
+
+1. In your CAD or slicer, place copies of the original base and lid in their intended assembled positions. Check their orientation, mating edges, screw centers and any locating tabs. Choose a straight section that is clear of the features to keep on **both** pieces.
+2. Export each part separately as STL, preserving the common orientation and coordinate system if your exporter allows it. Keep the originals. In Part Stretch, choose the same axis and units for both files.
+3. Place the band at the same physical section of the assembled pair. The exact-position fields use coordinates in the STL, so account for any translation applied during separate exports. Use the same **Change by** amount and **Keep start end fixed** on both files, with the lower-coordinate ends on the same side of the assembly. Check the highlighted region on each part before accepting the edit.
+4. Download each result. Bring the two STLs back into the slicer at 100% scale, reassemble them against the unchanged end, and check the fit before printing. In particular, check matching hole-center positions, the lip or groove, clearances, and the far-end fit. If the parts need to maintain fixed spacing for the circuit board or a gasket, confirm that spacing too.
+
+### Example with a 1 mm lid overhang
+
+These are illustrative dimensions, not a downloadable lid model or a tested editor export. Suppose the 80 mm base above occupies X = 0–80 mm and an 82 mm lid overhangs by 1 mm at each end, occupying X = −1–81 mm in assembly coordinates. The base's clear band is X = 30–50 mm. The same section is also clear on the lid.
+
+| Measurement or setting (mm) | Base | Lid, common coordinates | Lid, exported 1 mm to the right |
+| --- | ---: | ---: | ---: |
+| Original X extent in each STL | 0–80 | −1–81 | 0–82 |
+| Start / End | 30 / 50 | 30 / 50 | 31 / 51 |
+| Change by | +20 | +20 | +20 |
+| Expected overall length | 100 | 102 | 102 |
+
+The final base should occupy X = 0–100 mm. After reassembling the lid in its original relative position, its expected extent is X = −1–101 mm. The original 1 mm overhang is preserved at both ends. The +1 mm in the last column is only the example export translation; don't assume your own exporter applies it. Measure the actual file coordinates, or use the visual selection to identify the corresponding physical section.
+
+The same calculation applies to shortening a pair: enter the same negative change in both files, and keep the resulting band length positive. This works only when all the features that need to fit can be preserved or moved together by that regional edit. If you cannot find a suitable section in both pieces, edit the original CAD models or use a more selective mesh edit. A free manual alternative is the [cut-and-rejoin method](https://part-stretch-free.pages.dev/spacer). The complete paired-file editor and slicer journey has not been run for this illustrative case; check the actual assembled dimensions and print a small fit test if needed.
+
 You can do this manually for free in Blender with the [regional stretch instructions](https://part-stretch-free.pages.dev/resize-stl-keep-holes). If you try Part Stretch on your own file, [tell us what happened](https://github.com/YossiMH/part-stretch-public-qa/issues/1), or email part-stretch@eager-olive.primitive.email. A few dimensions and a description of anything that went wrong will help. Please don't share a private model.
