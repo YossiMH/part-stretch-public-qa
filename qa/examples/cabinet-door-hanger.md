@@ -1,6 +1,6 @@
 # Widen the span of an STL cabinet-door hanger
 
-A hanger that fits an 18 mm door will not fit a 22 mm door. Scaling the whole hanger along its span also makes the legs thicker. Instead, lengthen a plain section of the bridge between the legs.
+An 18 mm clear opening is too narrow for a 22 mm door. Scaling the whole hanger along its span also makes the legs thicker. Instead, lengthen a plain section of the bridge between the legs.
 
 This synthetic practice hanger is an illustration of the edit, not the original model from any forum thread or a load-rated hook.
 
@@ -23,7 +23,7 @@ This synthetic practice hanger is an illustration of the edit, not the original 
 | Bridge thickness | 4 mm | 4 mm |
 | Selected band length | 6 mm | 10 mm |
 
-[Download the independently generated expected STL](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/cabinet-door-hanger-expected.stl) to compare with your export. Both supplied files were reopened by a separate triangle reader; the original and expected reference each have a connected, closed surface with consistently oriented triangles, and the measured volumes are 5,760 and 6,048 mm³. Cross-sections through the legs and bridge confirmed the dimensions above. The expected model was generated directly from its dimensions and is not a Part Stretch export. Neither the actual editor journey nor a physical print of this example has been checked.
+[Download the independently generated expected STL](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/cabinet-door-hanger-expected.stl) to compare with your export. Both supplied files were reopened by a separate triangle reader; the original and expected reference each have a connected, closed surface with consistently oriented triangles, and the measured volumes are 5,760 and 6,048 mm³. Cross-sections confirmed the spans and the leg and bridge thicknesses. The band lengths in the table describe the intended edit; the reference meshes have no band markings. The expected model was generated directly from its dimensions and is not a Part Stretch export. Neither the actual editor journey nor a physical print of this example has been checked.
 
 The [OpenSCAD design](cabinet-door-hanger.scad) defines the same synthetic shape; change its gap from 18 to 22 to generate the reference design.
 
