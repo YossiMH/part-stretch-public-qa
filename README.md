@@ -34,6 +34,8 @@ We would like to hear what happens with real parts, including failed edits. [Tel
 
 [Practice: lengthen an electronics tray from 80 mm to 100 mm while preserving a cable notch and end wall thickness](qa/examples/cable-notch-tray.md).
 
+[Practice: lengthen and widen that tray in two edits, with an independent 100 × 50 mm reference](qa/examples/cable-notch-tray-two-axes.md).
+
 [Practice: widen a cabinet-door hanger from an 18 mm to a 22 mm clear opening without thickening its legs](qa/examples/cabinet-door-hanger.md).
 
 ## Practice: lengthen a bracket without changing its screw holes
