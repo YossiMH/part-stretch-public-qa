@@ -59,6 +59,17 @@ Use the same method on your own file. If the desired length is correct but a hol
 
 References: [PrusaSlicer measurement tool](https://help.prusa3d.com/article/measurement-tool_399451), [OrcaSlicer shortcuts](https://github.com/OrcaSlicer/OrcaSlicer/wiki/keyboard_shortcuts), [OrcaSlicer 2.5.2 measurement correction](https://github.com/OrcaSlicer/OrcaSlicer/wiki/release_2_5_2), [Bambu Studio measurement source](https://github.com/bambulab/BambuStudio/blob/2273faba1db5df289d62bb06884547c632bb9768/src/slic3r/GUI/Gizmos/GLGizmoMeasure.cpp). The practice numbers are from the existing digital geometry checks; this guide has not been exercised in all three slicers.
 
+## Check the edited STL before printing
+
+Keep the original STL and open the download separately. Check more than the overall size: a part can have the correct length and still be too wide at a screw hole.
+
+- In Bambu Studio, select the model in Prepare and open **Measure** from the toolbar (it may be in the second row). In PrusaSlicer, use the measurement tool on the left toolbar. [Prusa's measurement guide](https://help.prusa3d.com/article/measurement-tool_399451) describes its detection of points, edges, circles and planes.
+- Check the length between the same two end surfaces on both meshes. Check the width and height across the screw hole or slot separately. If the circular rim is recognized, use its center to check the distance between holes. If it is not recognized, use identifiable matching points and compare the same geometry on both meshes. Do not measure a hole along an oblique camera view as if that were its diameter.
+- Check a mating tab or boss in the same way. Its dimensions should agree with the original if it was entirely outside the band. Its distance from a feature on the other side of the band can change.
+- Check whether a protected feature extends through the band, even if its visible front face looks clear. A change in thread pitch, a bent brace or a distorted hidden hole is a reason to undo and move the band or to use a more selective edit.
+
+For a straight section on a Bambu Studio model, you can also stay in the slicer: [Scott Bouchard's cut-and-rejoin tutorial](https://www.youtube.com/watch?v=-QYRWXe14yA) describes cutting off both ends, resizing the middle and joining the meshes with a Boolean union. [Bambu Lab's Mesh Boolean tutorial](https://www.youtube.com/watch?v=HgwyAYLVvks) explains the union operation. Preserve the original project, check that the pieces join without gaps, and inspect the new sliced layers. These are free manual alternatives; we have not run that tutorial on your model.
+
 ## Return to the original print project
 
 Import the edited STL into a copy of your original 3MF project. Compare the two models before removing the old one. Check the placement, orientation, wall thickness and important features, and restore any material, paint, support or other object-specific settings that did not carry over. Slice again and inspect the layers before printing. Do not assume the old printer settings or supports will still fit the changed shape.
