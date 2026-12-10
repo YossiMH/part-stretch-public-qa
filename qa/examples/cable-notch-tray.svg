@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 365" role="img" aria-labelledby="t d">
+<title id="t">Lengthening a cable-notch tray</title><desc id="d">Same-scale top views show the 80 and 100 millimeter trays with the selected central band growing from 20 to 40 millimeters. Both end walls have the same 12 millimeter wide, 8 millimeter deep cable notch.</desc>
+<rect width="710" height="365" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#182432" font-size="15">
+<text x="24" y="26" font-size="18" font-weight="bold">Top view (same scale)</text>
+<text x="24" y="53">Original · 80 × 40 × 16 mm</text>
+<g stroke="#34495e" stroke-width="1.5" fill="#cdd6df"><rect x="24" y="65" width="240" height="120"/><rect x="30" y="71" width="228" height="108" fill="#fff"/><rect x="258" y="107" width="6" height="36" fill="#fff" stroke-dasharray="2 2"/></g>
+<rect x="114" y="65" width="60" height="120" fill="#50b4b0" fill-opacity=".3" stroke="#107a77" stroke-dasharray="5 4"/>
+<text x="144" y="120" text-anchor="middle" font-size="12" fill="#095b58">20 mm</text><text x="144" y="136" text-anchor="middle" font-size="12" fill="#095b58">band</text>
+<text x="24" y="218">Expected · 100 × 40 × 16 mm</text>
+<g stroke="#34495e" stroke-width="1.5" fill="#cdd6df"><rect x="24" y="230" width="300" height="120"/><rect x="30" y="236" width="288" height="108" fill="#fff"/><rect x="318" y="272" width="6" height="36" fill="#fff" stroke-dasharray="2 2"/></g>
+<rect x="114" y="230" width="120" height="120" fill="#50b4b0" fill-opacity=".3" stroke="#107a77" stroke-dasharray="5 4"/>
+<text x="174" y="284" text-anchor="middle" font-size="12" fill="#095b58">40 mm</text><text x="174" y="300" text-anchor="middle" font-size="12" fill="#095b58">band</text>
+<text x="390" y="53" font-weight="bold">End view · unchanged</text>
+<path d="M390 72H432V96H468V72H510V120H390Z" fill="#cdd6df" stroke="#34495e" stroke-width="1.5"/>
+<line x1="432" y1="64" x2="468" y2="64" stroke="#34495e"/><path d="M432 60V68M468 60V68" stroke="#34495e"/>
+<text x="450" y="60" font-size="12" text-anchor="middle">12 mm</text>
+<line x1="479" y1="72" x2="479" y2="96" stroke="#107a77"/><path d="M475 72H483M475 96H483" stroke="#107a77"/>
+<text x="488" y="89" font-size="12" fill="#095b58">8 mm</text>
+<text x="390" y="148">The cable notch remains</text><text x="390" y="169">12 mm wide and 8 mm deep.</text><text x="390" y="200">The end walls remain 2 mm thick.</text>
+<text x="390" y="240">The cavity gets longer;</text><text x="390" y="261">the width and height do not change.</text>
+</g></svg>
