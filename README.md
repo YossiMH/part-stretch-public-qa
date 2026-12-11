@@ -4,9 +4,13 @@
 
 ## Try it on your own part
 
-1. [Open Part Stretch](https://part-stretch-free.pages.dev/) and select **Choose a file** to open your STL. Check its original dimensions.
-2. Select **Choose stretch region**, pick the direction you want to change, and put the band entirely in the area you want to lengthen or shorten. If the middle third along the suggested axis is clear of the features you want to preserve, use that shortcut. Enter the number of millimeters to add or subtract in **Change by**.
-3. Select **Download model**, then reopen the result in your slicer and check the length, hole diameters and any distances that matter for assembly.
+1. [Open Part Stretch](https://part-stretch-free.pages.dev/) and select **Choose a file** to open a copy of your own STL. If you have a 3MF instead, [export the intended object from your slicer first](qa/examples/3mf-to-stretched-stl.md#export-the-one-object-you-want-to-change). Compare the editor's **Original size** with the dimensions you expect.
+2. Select **Choose stretch region**, pick the direction you want to change, and put the band entirely in the area you want to lengthen or shorten. If the middle third along the suggested axis is clear of the features you want to preserve, use that shortcut. Enter the number of millimeters to add or subtract in **Change by**. For example, enter +12 mm to lengthen a 36 mm part to 48 mm, or −5 mm to shorten a 50 mm part to 45 mm.
+3. Select **Download model**, then reopen the result in your slicer at 100% scale and [check the length, hole diameters and any distances that matter for assembly](qa/examples/3mf-to-stretched-stl.md#check-the-length-hole-size-and-hole-spacing-in-the-slicer).
+
+If the model's size looks wrong, open **Model size looks wrong?** and set **Original file units** to the known source units before editing. Changing the display from mm to inches only changes the displayed measurements. Downloads use millimeters.
+
+If the file includes other objects, [separate the intended object first](qa/examples/3mf-to-stretched-stl.md#edit-only-one-of-several-objects-in-an-stl). If the length you want to change is diagonal to X, Y and Z, [rotate a copy before editing](qa/examples/3mf-to-stretched-stl.md#when-the-part-is-at-an-angle-to-the-three-axes). Orbiting the preview does not rotate the file.
 
 Everything crossing the band changes, even if it belongs to another part of the model. You can also use [the free manual Blender method](https://part-stretch-free.pages.dev/resize-stl-keep-holes) if you need more control.
 
@@ -20,11 +24,7 @@ We would like to hear what happens with real parts, including failed edits. [Tel
 
 [See the spacer example and a manual Blender method](https://part-stretch-free.pages.dev/spacer). If you try the editor on your own part, please check the exported dimensions in your slicer before printing. You can [email us](mailto:part-stretch@eager-olive.primitive.email?subject=Part%20Stretch%20%E2%80%94%20my%20STL%20trial&body=What%20I%20wanted%20to%20change%3A%0A%0AWhat%20needed%20to%20stay%20the%20same%3A%0A%0AWhat%20happened%2C%20including%20any%20dimensions%20I%20checked%3A%0A%0AWhere%20I%20got%20stuck%3A%0A) (part-stretch@eager-olive.primitive.email), use the editor's feedback controls, or reply to [our public request for real STL trials](https://github.com/YossiMH/part-stretch-public-qa/issues/1). You do not need a GitHub account to email us. A few sentences about what you tried and what happened are enough; please don't attach private files or post personal details.
 
-[Starting with a 3MF project? Export one object from Bambu Studio, OrcaSlicer or PrusaSlicer, edit it, and return it to your print project](qa/examples/3mf-to-stretched-stl.md).
-
-[Several objects in one STL? Separate the intended part before stretching it](qa/examples/3mf-to-stretched-stl.md#edit-only-one-of-several-objects-in-an-stl).
-
-[How to check overall length, hole diameter and screw spacing in your slicer after an STL edit](qa/examples/3mf-to-stretched-stl.md#check-the-length-hole-size-and-hole-spacing-in-the-slicer).
+[Return the edited STL to your original 3MF print project](qa/examples/3mf-to-stretched-stl.md#return-to-the-original-print-project).
 
 [Practice: shorten an L-shaped support from 50 mm to 45 mm, with original STL and actual reference export](qa/examples/shorten-support.md).
 
