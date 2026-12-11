@@ -4,6 +4,8 @@ A free 30-minute activity for a 3D printing club or makerspace, from the Part St
 
 ## Before the session
 
+[Share or print the participant invitation card](workshop-invite.svg). Its QR code points directly to the free editor; attendees can also type the printed address on a computer.
+
 Ask each participant to bring a copy of an STL they already need to change, along with the target dimension and one or two dimensions that must stay the same. A spacer, enclosure, non-load-bearing bracket or simple holder with a plain section is a good candidate. Avoid safety-critical parts. If someone only has a 3MF print project, [export the intended object as a separate STL first](3mf-to-stretched-stl.md).
 
 Have a slicer with a measurement tool available. Keep the original file unmodified. If a participant has no suitable part, they can use the practice STL below, but that is a demonstration rather than a trial on their own model.
