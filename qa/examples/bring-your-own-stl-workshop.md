@@ -2,6 +2,17 @@
 
 A free 30-minute activity for a 3D printing club or makerspace, from the Part Stretch project. Participants bring an existing STL that needs a different length but has holes, tabs or other features they want to retain. Everyone works on their own device; no account, fee or physical print is required.
 
+## Try one part during an open studio
+
+If someone already has an STL and knows the size they need, they can try the editor during an open studio without waiting for a scheduled class. Allow about five minutes for a simple, ready-to-edit part and more time if it needs preparation.
+
+1. Ask the maker what needs to change and what must keep its dimensions. Record the original and target lengths. A spacer or holder with a clear section is a good choice; skip safety-critical parts.
+2. [Open the free editor](https://part-stretch-free.pages.dev/), choose the maker's STL, and select **Choose stretch region**. Choose the direction of the length change and put the entire band clear of protected features. Enter the difference in **Change by**. If the original size looks wrong, or the source is a 3MF, use the preparation steps below before editing.
+3. Download the result and open it in the slicer at 100% scale. Check the overall length and at least one dimension that must remain unchanged. If a hole, clip or thread intersects the band, try moving the band; if there is no clear band, use a more selective CAD or mesh edit instead.
+4. If the maker wants to report the result, point them to [the four feedback questions below](#optional-feedback). Failed attempts are welcome. They can respond privately without attaching their model, and they do not need to sign up.
+
+For a manual alternative or a part that needs more preparation, use the [free Blender instructions](https://part-stretch-free.pages.dev/spacer) or the full activity below. Checking digital dimensions does not establish printed fit or strength.
+
 ## Before the session
 
 [Share or print the participant invitation card](workshop-invite.svg). Its QR code points directly to the free editor; attendees can also type the printed address on a computer.
