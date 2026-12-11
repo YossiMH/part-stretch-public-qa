@@ -17,6 +17,14 @@ For a manual alternative or a part that needs more preparation, use the [free Bl
 
 [Share or print the participant invitation card](workshop-invite.svg). Its QR code points directly to the free editor; attendees can also type the printed address on a computer.
 
+### Invitation to share with members
+
+If your group has an announcements channel or mailing list, you can copy this invitation into it:
+
+> The Part Stretch project is looking for people who need to lengthen or shorten an existing STL without changing the size of features like screw holes. If you have a part you already need to modify, would you try it? Open https://part-stretch-free.pages.dev/ and put the stretch band in a section that doesn't contain the features you want to preserve. Editing and downloading are free, no account is needed, and the file stays on your device. Check the downloaded dimensions in your slicer before printing. A short report of what you tried and what happened (even if it didn't work) would help: part-stretch@eager-olive.primitive.email. No file attachment needed.
+
+If the band would cross a feature that needs to stay the same, the tool may not be suitable. The project also provides a [free manual Blender method](https://part-stretch-free.pages.dev/resize-stl-keep-holes).
+
 Ask each participant to bring a copy of an STL they already need to change, along with the target dimension and one or two dimensions that must stay the same. A spacer, enclosure, non-load-bearing bracket or simple holder with a plain section is a good candidate. Avoid safety-critical parts. If someone only has a 3MF print project, [export the intended object as a separate STL first](3mf-to-stretched-stl.md).
 
 Have a slicer with a measurement tool available. Keep the original file unmodified. If a participant has no suitable part, they can use the practice STL below, but that is a demonstration rather than a trial on their own model.
@@ -36,6 +44,8 @@ The band changes everything it crosses, even if a second object is in the file. 
 ## Optional feedback
 
 Participants who tried their own STL can each send a short report, even if the edit failed. No model, filename, screenshots, contact list or account is needed. Please do not collect other people's personal information or submit practice-model results as own-file trials. Feedback and anonymous usage counts are optional and do not affect access to the editor.
+
+If you're short on time, [send a two-line report](mailto:part-stretch@eager-olive.primitive.email?subject=My%20Part%20Stretch%20trial&body=I%20tried%20my%20own%20STL%20%28what%20I%20wanted%20to%20change%29%3A%0AWhat%20happened%20%28worked%2C%20didn%27t%20work%2C%20or%20where%20I%20got%20stuck%29%3A%0A). If you measured the result, please include those measurements. The longer questions below are optional.
 
 Copy these questions:
 
