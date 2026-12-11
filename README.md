@@ -16,7 +16,7 @@ Everything crossing the band changes, even if it belongs to another part of the 
 
 We would like to hear what happens with real parts, including failed edits. [Tell us what you tried](https://github.com/YossiMH/part-stretch-public-qa/issues/1), or [email us](mailto:part-stretch@eager-olive.primitive.email?subject=My%20Part%20Stretch%20trial). You do not need to send your STL or create an account.
 
-[Running a 3D printing club or makerspace session? Use this 30-minute bring-your-own-STL activity](qa/examples/bring-your-own-stl-workshop.md).
+Running a 3D printing club or makerspace? [Try one part during an open studio](qa/examples/bring-your-own-stl-workshop.md#try-one-part-during-an-open-studio) or [use the full 30-minute bring-your-own-STL activity](qa/examples/bring-your-own-stl-workshop.md#run-the-activity).
 
 **A test of the live editor (December 8, 2026):** We opened a Prusa Mendel belt clamp from disk, chose the middle third along X, added 4 mm and downloaded the STL. The overall length grew from 28 to 32 mm, and the distance between mounting-hole centers grew from 18 to 22 mm. At three heights through the reopened STL, the full contours of both holes matched the original contours after translating the holes 2 mm in opposite directions. We checked digital geometry in Chrome; we have not printed this modification or tested its strength.
 
