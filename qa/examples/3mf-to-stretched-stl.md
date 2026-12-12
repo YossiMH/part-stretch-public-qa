@@ -50,6 +50,24 @@ Try the distinction on the [two-hole practice bracket](../../README.md#practice-
 
 These are calculated expectations for the documented practice mesh and the section edit, not new measured exports. Reopen each downloaded STL in the slicer to verify the result. If no suitable band exists, try the manual cut-and-join method or a more selective mesh edit. Do not scale all the matching pins to compensate for a change in hole spacing.
 
+For a longer practice part with the exact 250-to-240 mm change, use these synthetic files. This is a plain rail with two square 6 × 6 mm peg openings, not a copy of the shelf or its mating parts.
+
+- [Download the original 250 mm rail](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/shelf-shortening-original.stl).
+- [Download the 240 mm reference with unchanged peg spacing](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/shelf-shortening-fixed-spacing.stl).
+- [Download the 240 mm reference with the pegs 10 mm closer together](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/shelf-shortening-closer-spacing.stl).
+
+Open the original in [Part Stretch](https://part-stretch-free.pages.dev/). It should measure 250 × 20 × 4 mm. Choose X, **Enter exact positions**, and enter −10 mm in **Change by**. Use **Drop an Anchor** and **Keep start end fixed**. Try the first band below, download the result and check it in the slicer. Reopen the original file before trying the second band.
+
+| Band (mm) | Overall length (mm) | Peg opening (mm) | Center spacing (mm) |
+| --- | ---: | --- | ---: |
+| Original | 250 | 6 × 6 | 140 |
+| 195–225 (after both openings) | 240 | 6 × 6 | 140 |
+| 80–110 (between the openings) | 240 | 6 × 6 | 130 |
+
+Each 30 mm band becomes 20 mm. The first opening stays centered at X = 35 mm; the second stays at X = 175 mm in the first edit and moves to X = 165 mm in the second. If the mating pins cannot move, the first edit is the relevant one. If the shortened part needs the pins closer together, the second edit is the relevant one. Measure your actual part rather than copying these example coordinates.
+
+The reference meshes were constructed directly from the stated dimensions and checked for closed, consistently oriented triangle edges and the expected volume. A separate coordinate mapping of the original rail produced exactly the same triangle coordinates in both references. They are calculated reference models, not editor exports or physical print tests. The [OpenSCAD source](shelf-shortening.scad) describes the three shapes.
+
 ### Distribute a length change across two clear sections
 
 If a bracket has a hole or locating tab in the middle, a single large band might distort it. Split the required length change between smaller bands that avoid the feature. The edits happen one after the other.
