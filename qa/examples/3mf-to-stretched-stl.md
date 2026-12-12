@@ -50,6 +50,30 @@ Try the distinction on the [two-hole practice bracket](../../README.md#practice-
 
 These are calculated expectations for the documented practice mesh and the section edit, not new measured exports. Reopen each downloaded STL in the slicer to verify the result. If no suitable band exists, try the manual cut-and-join method or a more selective mesh edit. Do not scale all the matching pins to compensate for a change in hole spacing.
 
+### Distribute a length change across two clear sections
+
+If a bracket has a hole or locating tab in the middle, a single large band might distort it. Split the required length change between smaller bands that avoid the feature. The edits happen one after the other.
+
+For an illustrative 100 mm rail along Z, suppose three 10 mm-wide mounting features occupy 0–10, 45–55 and 90–100 mm. You want another 20 mm of overall length, shared equally between the two gaps.
+
+1. Choose Z, then use **Enter exact positions** to select the band from 20 to 30 mm. Enter 10 mm in **Change by**. Choose **Drop an Anchor** and **Keep start end fixed** so the first mounting feature stays in place.
+2. Once the preview is correct, choose **Apply and edit another section**. Select Z again. The upper gap has moved by 10 mm: the original 70–80 mm band is now 80–90 mm. Select that new band, enter 10 mm in **Change by**, and keep the start end fixed again.
+3. Check the preview and download the STL. Measure the three feature positions and overall length in your slicer. Each band must be clear of all protected geometry, including features on the back of the model.
+
+| Measurement along Z (mm) | Original | After first edit | After second edit |
+| --- | ---: | ---: | ---: |
+| Overall length | 100 | 110 | 120 |
+| First feature center | 5 | 5 | 5 |
+| Middle feature center | 50 | 60 | 60 |
+| Far feature center | 95 | 105 | 115 |
+| First-to-middle spacing | 45 | 55 | 55 |
+| Middle-to-far spacing | 45 | 45 | 55 |
+| Width of each feature along Z | 10 | 10 | 10 |
+
+These are calculated dimensions for an illustrative rail, not a downloadable model or measured editor export. The example assumes both bands cross only geometry that can change. Choose the gaps on the **current** model after each edit, not by copying their original coordinates. Equal additions give equal increases in the two spacings; if the gaps start at different lengths and you want the same percentage change, divide the total change in proportion to their original lengths. If the middle feature must remain fixed relative to one end, use a different distribution or anchor. For a reduction, keep each band wider than the amount removed from it.
+
+You can also cut and resize each plain section separately in a mesh editor; see the [free Blender method](https://part-stretch-free.pages.dev/spacer). Check the actual mating parts before printing.
+
 ## Fit the mounting holes to an existing spacing
 
 Use **Set hole spacing** when you know the distance between the screw centers that the part needs to fit. This changes the section length by the difference between the two measurements.
