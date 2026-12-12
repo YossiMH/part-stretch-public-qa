@@ -32,7 +32,7 @@ PrusaSlicer's **Split to objects** places the new objects on the print bed, so i
 
 1. Open the STL with **Choose a file**. Confirm the imported dimensions against the original in your slicer. If they do not match, resolve that before changing anything.
 2. Choose **Choose stretch region** and the axis along the length to change. Put the whole band in a plain section, outside the holes, braces and other features that need to retain their shape.
-3. Enter the extra length or the target overall length. If two holes need to keep their original spacing, keep both on the same side of the band. If they need to move farther apart, put the band between them. Use **Drop an Anchor** if one end needs to stay in place.
+3. Enter the extra length or the target overall length. If two holes need to keep their original spacing, keep both on the same side of the band. If they need to move farther apart, put the band between them. If both holes also need to stay at their original positions in the STL, select **Drop an Anchor** after previewing a nonzero change and choose the side containing both holes. Without that anchor, the two holes can move together even though their spacing stays the same. Check placement again in your slicer, which may reposition an imported object.
 4. Preview the result, download the STL, and reopen it in your slicer. Check the overall length, hole diameters, center spacing and any other fitted dimensions.
 
 For a simple straight section, another free option is to cut the model twice, lengthen the middle, and join it back to the unchanged ends. [See the manual Blender method](https://part-stretch-free.pages.dev/spacer). If the protected geometry overlaps the entire available band, use a CAD or more selective mesh edit instead.
