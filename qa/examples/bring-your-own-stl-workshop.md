@@ -11,6 +11,8 @@ If someone already has an STL and knows the size they need, they can try the edi
 3. Download the result and open it in the slicer at 100% scale. Check the overall length and at least one dimension that must remain unchanged. If a hole, clip or thread intersects the band, try moving the band; if there is no clear band, use a more selective CAD or mesh edit instead.
 4. If the maker wants to report the result, point them to [the four feedback questions below](#optional-feedback). Failed attempts are welcome. They can respond privately without attaching their model, and they do not need to sign up.
 
+If the part needs to fit screws a specific distance apart, [use **Set hole spacing**](3mf-to-stretched-stl.md#fit-the-mounting-holes-to-an-existing-spacing) with one complete hole on each side of the band. Check the hole diameters and center spacing in the slicer.
+
 For a manual alternative or a part that needs more preparation, use the [free Blender instructions](https://part-stretch-free.pages.dev/spacer) or the full activity below. Checking digital dimensions does not establish printed fit or strength.
 
 ## Before the session
