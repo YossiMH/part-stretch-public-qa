@@ -1,12 +1,12 @@
 # Lengthen the straight middle without changing the flared or bent ends
 
-[Download the original 36 mm practice STL](flared-bent-original.stl). It is a synthetic part inspired by a common Tinkercad question about making a part 48 mm long while retaining its two ends. It is not that person's original file.
+[Download the original 36 mm practice STL](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/flared-bent-original.stl) (1.9 KB) · [Open Part Stretch](https://part-stretch-free.pages.dev/). It is a synthetic part inspired by a common Tinkercad question about making a part 48 mm long while retaining its two ends. It is not that person's original file.
 
 ![Top views at the same scale: the flared end stays fixed, the straight middle gains 12 mm, and the bent end moves right 12 mm.](flared-bent.svg)
 
 ## Edit the part
 
-1. Open the STL in [Part Stretch](https://part-stretch-free.pages.dev/). Check that the original size is 36 × 11 × 3 mm.
+1. In [Part Stretch](https://part-stretch-free.pages.dev/), choose the downloaded STL with **Choose a file**, or drop it onto the editor. Check that the original size is 36 × 11 × 3 mm.
 2. Choose **Choose stretch region**, select **Across (X)**, and choose **Enter exact positions**. Set the start to 12 mm and the end to 24 mm. The whole flare and bent end should be outside the band.
 3. Enter 12 mm in **Change by**. Choose **Drop an Anchor** and **Keep start end fixed**. The length should now be 48 mm.
 4. Download the model. Reopen it in your slicer and check its measurements and layers across the two band boundaries.
