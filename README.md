@@ -12,6 +12,10 @@ The diagram shows which kind of edit Part Stretch is for: the straight middle gr
 2. Select **Choose stretch region**, pick the direction you want to change, and put the band entirely in the area you want to lengthen or shorten. If the middle third along the suggested axis is clear of the features you want to preserve, use that shortcut. Enter the number of millimeters to add or subtract in **Change by**. For example, enter +12 mm to lengthen a 36 mm part to 48 mm, or −5 mm to shorten a 50 mm part to 45 mm.
 3. Select **Download model**, then reopen the result in your slicer at 100% scale and [check the length, hole diameters and any distances that matter for assembly](qa/examples/3mf-to-stretched-stl.md#check-the-length-hole-size-and-hole-spacing-in-the-slicer).
 
+For mounting holes, choose **Set hole spacing**. Enter the spacing before this section edit in **Before this edit** and the spacing you want in **Target spacing**. Measure center to center along the chosen axis. This replaces the current **Change by** amount. The editor does not detect holes, so keep one complete hole and rim on each side of the band and check the exported spacing and hole size in your slicer.
+
+On the opening page, adjust **Spacer length**, then choose **Edit this size** to open that sample at the length you selected.
+
 If the model's size looks wrong, open **Model size looks wrong?** and set **Original file units** to the known source units before editing. Changing the display from mm to inches only changes the displayed measurements. Downloads use millimeters.
 
 If the file includes other objects, [separate the intended object first](qa/examples/3mf-to-stretched-stl.md#edit-only-one-of-several-objects-in-an-stl). If the length you want to change is diagonal to X, Y and Z, [rotate a copy before editing](qa/examples/3mf-to-stretched-stl.md#when-the-part-is-at-an-angle-to-the-three-axes). Orbiting the preview does not rotate the file.
@@ -26,7 +30,7 @@ If you're still stuck, [email a short description](mailto:part-stretch@eager-oli
 
 Everything crossing the band changes, even if it belongs to another part of the model. You can also use [the free manual Blender method](https://part-stretch-free.pages.dev/resize-stl-keep-holes) if you need more control.
 
-We would like to hear what happens with real parts, including failed edits. [Send a two-line report](mailto:part-stretch@eager-olive.primitive.email?subject=My%20Part%20Stretch%20trial&body=I%20tried%20my%20own%20STL%20%28what%20I%20wanted%20to%20change%29%3A%0AWhat%20happened%20%28worked%2C%20didn%27t%20work%2C%20or%20where%20I%20got%20stuck%29%3A%0A) or [reply to our request for real STL trials](https://github.com/YossiMH/part-stretch-public-qa/issues/1). You can report an attempt even if you could not import or download the file. You do not need to send your STL or create an account.
+We would like to hear what happens with real parts, including failed edits. [Send a two-line report](mailto:part-stretch@eager-olive.primitive.email?subject=My%20Part%20Stretch%20trial&body=I%20tried%20my%20own%20STL%20%28what%20I%20wanted%20to%20change%29%3A%0AWhat%20happened%20%28worked%2C%20didn%27t%20work%2C%20or%20where%20I%20got%20stuck%29%3A%0A) or [reply to our request for real STL trials](https://github.com/YossiMH/part-stretch-public-qa/issues/1). You can report an attempt even if you could not import or download the file. Email does not require a Part Stretch or GitHub account, and you do not need to attach your model.
 
 Running a 3D printing club or makerspace? [Share the short invitation with your group](qa/examples/bring-your-own-stl-workshop.md#invitation-to-share-with-members), [try one part during an open studio](qa/examples/bring-your-own-stl-workshop.md#try-one-part-during-an-open-studio), or [use the full 30-minute bring-your-own-STL activity](qa/examples/bring-your-own-stl-workshop.md#run-the-activity).
 
