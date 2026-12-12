@@ -58,6 +58,10 @@ Running a 3D printing club or makerspace? [Share the short invitation with your 
 
 [Practice: make a card box taller or longer while preserving its retaining tabs](qa/examples/card-box-tabs.md).
 
+[Practice: shorten a 250 mm rail to 240 mm while retaining the original peg-hole spacing, or move the openings closer together](qa/examples/3mf-to-stretched-stl.md#shorten-a-part-without-losing-the-fit).
+
+[Practice: add 20 mm across two gaps while keeping three mounting pads and their holes unchanged](qa/examples/3mf-to-stretched-stl.md#distribute-a-length-change-across-two-clear-sections).
+
 ## Practice: lengthen a bracket without changing its screw holes
 
 [Download the practice STL](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/mounting-hole-spacing.stl) (20 KB) and open it with **Choose a file** in [Part Stretch](https://part-stretch-free.pages.dev/). The original is 60 × 16 × 4 mm. It has two 6 mm round holes 40 mm apart, with centers at X = 7 and X = 47 mm.
