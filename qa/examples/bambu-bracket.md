@@ -12,6 +12,8 @@ A [Bambu Studio question](https://forum.bambulab.com/t/keeping-hole-size-the-sam
 4. Set the whole-model length on that axis to 80 mm. Leave both ends moving equally if you want to reproduce our test. Preview the brace and holes, then download the STL.
 5. Reopen the download in your slicer and check its overall size, both hole diameters and the brace before printing. [How to measure the original and edited STL in your slicer](3mf-to-stretched-stl.md#check-the-length-hole-size-and-hole-spacing-in-the-slicer).
 
+![Magnified Y-axis strip: the brace ends at 0 mm, the stretch band spans 2–4 mm, and the nearest edge of the upper hole is near 6.69 mm.](bambu-bracket-band.svg)
+
 ## What the saved STL measured
 
 | Feature | Original | After the edit |
