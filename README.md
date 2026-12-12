@@ -12,6 +12,14 @@ If the model's size looks wrong, open **Model size looks wrong?** and set **Orig
 
 If the file includes other objects, [separate the intended object first](qa/examples/3mf-to-stretched-stl.md#edit-only-one-of-several-objects-in-an-stl). If the length you want to change is diagonal to X, Y and Z, [rotate a copy before editing](qa/examples/3mf-to-stretched-stl.md#when-the-part-is-at-an-angle-to-the-three-axes). Orbiting the preview does not rotate the file.
 
+### If you can't get your first file open
+
+- If you opened Part Stretch inside another app, [open the editor in its own browser tab](https://part-stretch-free.pages.dev/) on the computer where you keep your STL. Try **Choose a file** or drag one STL onto the opening page. Keep the original file.
+- If your file is a 3MF, OBJ, ZIP or sliced print file, first obtain the original geometry and export an STL. [See the steps for a 3MF project](qa/examples/3mf-to-stretched-stl.md#export-the-one-object-you-want-to-change). Renaming the file to `.stl` will not convert it.
+- If an STL fails to load, try opening the same file in your slicer. If it opens there, export the intended object as a new STL and try that copy. If the editor still fails, try **Try the example** on the opening page to see whether the problem also affects the built-in model. The example is only a diagnostic; you do not need to complete it before working on your own part.
+
+If you're still stuck, [email a short description](mailto:part-stretch@eager-olive.primitive.email?subject=Part%20Stretch%20file%20opening%20problem&body=What%20kind%20of%20file%20I%20tried%20to%20open%3A%0AWhat%20happened%20or%20what%20the%20error%20said%3A%0ADid%20the%20built-in%20example%20open%20%28if%20tried%29%3A%0A) or [reply here](https://github.com/YossiMH/part-stretch-public-qa/issues/1). You can omit the model and filename. A failed attempt to open your own STL is useful feedback too.
+
 Everything crossing the band changes, even if it belongs to another part of the model. You can also use [the free manual Blender method](https://part-stretch-free.pages.dev/resize-stl-keep-holes) if you need more control.
 
 We would like to hear what happens with real parts, including failed edits. [Send a two-line report](mailto:part-stretch@eager-olive.primitive.email?subject=My%20Part%20Stretch%20trial&body=I%20tried%20my%20own%20STL%20%28what%20I%20wanted%20to%20change%29%3A%0AWhat%20happened%20%28worked%2C%20didn%27t%20work%2C%20or%20where%20I%20got%20stuck%29%3A%0A) or [reply to our request for real STL trials](https://github.com/YossiMH/part-stretch-public-qa/issues/1). You can report an attempt even if you could not import or download the file. You do not need to send your STL or create an account.
