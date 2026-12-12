@@ -37,6 +37,17 @@ PrusaSlicer's **Split to objects** places the new objects on the print bed, so i
 
 For a simple straight section, another free option is to cut the model twice, lengthen the middle, and join it back to the unchanged ends. [See the manual Blender method](https://part-stretch-free.pages.dev/spacer). If the protected geometry overlaps the entire available band, use a CAD or more selective mesh edit instead.
 
+## Fit the mounting holes to an existing spacing
+
+Use **Set hole spacing** when you know the distance between the screw centers that the part needs to fit. This changes the section length by the difference between the two measurements.
+
+1. Measure the original hole centers in the slicer along the axis you want to change. Measure the target center spacing on the object the part will fit. Use the same units for both measurements.
+2. Open the STL in Part Stretch, choose that axis and place the entire band between the two holes. Keep both complete holes, including their rims and any countersinks, outside the band. Check the back of the model too.
+3. Select **Set hole spacing**. Enter the original spacing before the current section edit in **Before this edit** and the desired spacing in **Target spacing**. If you have already previewed a different change, do not enter the spacing from that preview as the original. The new measurement replaces the current section change rather than adding to it.
+4. Select **Preview change**, download the edited STL and [measure the result in your slicer](#check-the-length-hole-size-and-hole-spacing-in-the-slicer). Use **Undo** if the preview changes a feature you need to preserve. If the spacing should stay the same, put the band beyond both holes instead and use **Change by**.
+
+For example, on the [downloadable practice bracket](../../README.md#practice-lengthen-a-bracket-without-changing-its-screw-holes), use X and a band from 20 to 30 mm. Enter 40 mm before the edit and 50 mm as the target. This is equivalent to adding 10 mm to the section; the expected exported overall length is 70 mm, the hole spacing is 50 mm, and each hole remains nominally 6 mm in diameter. These expected practice dimensions come from the existing digital geometry checks. The full browser flow for the spacing control was checked on a different clamp model; neither result establishes printed fit or strength.
+
 ## When the part is at an angle to the three axes
 
 Part Stretch edits along the file's X, Y or Z direction. Orbiting the view does not rotate the STL itself. If the desired length runs diagonally across those directions, rotate a copy of the geometry first. You can do this in free Blender without scaling the part:
