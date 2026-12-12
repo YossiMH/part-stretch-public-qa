@@ -14,7 +14,7 @@ If the file includes other objects, [separate the intended object first](qa/exam
 
 Everything crossing the band changes, even if it belongs to another part of the model. You can also use [the free manual Blender method](https://part-stretch-free.pages.dev/resize-stl-keep-holes) if you need more control.
 
-We would like to hear what happens with real parts, including failed edits. [Tell us what you tried](https://github.com/YossiMH/part-stretch-public-qa/issues/1), or [email us](mailto:part-stretch@eager-olive.primitive.email?subject=My%20Part%20Stretch%20trial). You do not need to send your STL or create an account.
+We would like to hear what happens with real parts, including failed edits. [Send a two-line report](mailto:part-stretch@eager-olive.primitive.email?subject=My%20Part%20Stretch%20trial&body=I%20tried%20my%20own%20STL%20%28what%20I%20wanted%20to%20change%29%3A%0AWhat%20happened%20%28worked%2C%20didn%27t%20work%2C%20or%20where%20I%20got%20stuck%29%3A%0A) or [reply to our request for real STL trials](https://github.com/YossiMH/part-stretch-public-qa/issues/1). You can report an attempt even if you could not import or download the file. You do not need to send your STL or create an account.
 
 Running a 3D printing club or makerspace? [Share the short invitation with your group](qa/examples/bring-your-own-stl-workshop.md#invitation-to-share-with-members), [try one part during an open studio](qa/examples/bring-your-own-stl-workshop.md#try-one-part-during-an-open-studio), or [use the full 30-minute bring-your-own-STL activity](qa/examples/bring-your-own-stl-workshop.md#run-the-activity).
 
