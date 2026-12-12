@@ -54,7 +54,7 @@ For a longer practice part with the exact 250-to-240 mm change, use these synthe
 
 - [Download the original 250 mm rail](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/shelf-shortening-original.stl).
 - [Download the 240 mm reference with unchanged peg spacing](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/shelf-shortening-fixed-spacing.stl).
-- [Download the 240 mm reference with the pegs 10 mm closer together](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/shelf-shortening-closer-spacing.stl).
+- [Download the 240 mm reference with the peg openings 10 mm closer together](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/shelf-shortening-closer-spacing.stl).
 
 Open the original in [Part Stretch](https://part-stretch-free.pages.dev/). It should measure 250 × 20 × 4 mm. Choose X, **Enter exact positions**, and enter −10 mm in **Change by**. Use **Drop an Anchor** and **Keep start end fixed**. Try the first band below, download the result and check it in the slicer. Reopen the original file before trying the second band.
 
