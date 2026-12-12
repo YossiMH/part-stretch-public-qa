@@ -6,11 +6,11 @@ A [Bambu Studio question](https://forum.bambulab.com/t/keeping-hole-size-the-sam
 
 ## Where to put the stretch region
 
-1. Open the original, unscaled object in Bambu Studio and export it as an STL. Do not use the already stretched object in the attachment.
+1. Open the original, unscaled object in Bambu Studio and export it as an STL. Do not use the already stretched object in the attachment. [How to export just that object from your 3MF project](3mf-to-stretched-stl.md#export-the-one-object-you-want-to-change).
 2. Open that STL in Part Stretch. Select the axis along the leg to be lengthened. The original model measured 40 × 40 × 20 mm in our test, with the leg along Y.
 3. Choose a stretch region entirely in the plain upright between the tip of the diagonal brace and the nearest edge of the upper screw hole. In our imported mesh, the brace ended at Y = 0 mm, the upper hole began near Y = 6.69 mm, and we selected Y = 2 to 4 mm. Use the visible features if your export has a different origin or orientation.
 4. Set the whole-model length on that axis to 80 mm. Leave both ends moving equally if you want to reproduce our test. Preview the brace and holes, then download the STL.
-5. Reopen the download in your slicer and check its overall size, both hole diameters and the brace before printing.
+5. Reopen the download in your slicer and check its overall size, both hole diameters and the brace before printing. [How to measure the original and edited STL in your slicer](3mf-to-stretched-stl.md#check-the-length-hole-size-and-hole-spacing-in-the-slicer).
 
 ## What the saved STL measured
 
@@ -43,4 +43,6 @@ The original question also asked about enlarging or reducing an existing hole. P
 
 These are documented editing methods, not additional tests of the original bracket. Check the resulting mesh and print fit before relying on the changed part.
 
-Have another bracket or an STL with a similar problem? [Try the editor](https://part-stretch-free.pages.dev/) and [tell us what you measured](https://github.com/YossiMH/part-stretch-public-qa/issues/1). Please do not attach private models or personal information to the public issue.
+Have another bracket or an STL with a similar problem? [Try the editor](https://part-stretch-free.pages.dev/). If you need help choosing a band, or if the file won't open or the result is wrong, we'd like to hear that too.
+
+[Email a two-line report](mailto:part-stretch@eager-olive.primitive.email?subject=Part%20Stretch%20trial%20-%20bracket&body=What%20I%20wanted%20to%20change%3A%0AWhat%20happened%20%28worked%2C%20didn%27t%20work%2C%20or%20where%20I%20got%20stuck%29%3A%0A), or [reply to the public STL trial request](https://github.com/YossiMH/part-stretch-public-qa/issues/1). No Part Stretch or GitHub account is needed to email us. Please keep your model and personal details private; no attachment is needed.
