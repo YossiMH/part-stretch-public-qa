@@ -4,6 +4,8 @@
 
 ![Top views at the same scale: the flared end stays fixed, the straight middle gains 12 mm, and the bent end moves right 12 mm.](flared-bent.svg)
 
+[Download the independently generated 48 mm reference STL](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/flared-bent-expected.stl) (1.9 KB). You can reopen the original, your own edited export and this reference in your slicer to compare the ends and dimensions. The reference is built directly from the target polygon, not exported by Part Stretch. Different triangulation is normal.
+
 ## Edit the part
 
 1. In [Part Stretch](https://part-stretch-free.pages.dev/), choose the downloaded STL with **Choose a file**, or drop it onto the editor. Check that the original size is 36 × 11 × 3 mm.
@@ -28,4 +30,4 @@ In Tinkercad, use two cuts through the straight middle to make a left piece, mid
 
 For your own file, look for a band that crosses only material you want to stretch; a hidden feature crossing that band would change too. If the original has no suitable straight section, use a CAD or mesh editor with more selective controls. Part Stretch edits and exports STL files free without an account; guest model processing stays on your device. If you try it on your own part, tell us what worked or where you got stuck in the editor's optional feedback or [the public trial thread](https://github.com/YossiMH/part-stretch-public-qa/issues/1). Do not post private models.
 
-The [source polygon](flared-bent.scad) describes the synthetic shape. Different triangulation during STL generation is normal. No third-party geometry is redistributed.
+The [source polygon](flared-bent.scad) describes the original synthetic shape; set `extension = 12` to generate the target. Different triangulation during STL generation is normal. No third-party geometry is redistributed.
