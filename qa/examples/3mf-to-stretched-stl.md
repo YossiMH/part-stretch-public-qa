@@ -37,6 +37,19 @@ PrusaSlicer's **Split to objects** places the new objects on the print bed, so i
 
 For a simple straight section, another free option is to cut the model twice, lengthen the middle, and join it back to the unchanged ends. [See the manual Blender method](https://part-stretch-free.pages.dev/spacer). If the protected geometry overlaps the entire available band, use a CAD or more selective mesh edit instead.
 
+### Shorten a part without losing the fit
+
+To fit a 250 mm part into a 240 mm opening, the length must decrease by 10 mm. The stretch band must be wider than the amount you remove, so a 10 mm-wide band will not work for this edit. Find a wider plain section before entering `-10` in **Change by**. If the holes must keep their spacing, put that entire section to one side of all the holes. If you put the band between them, the holes move closer together even if each hole keeps its original diameter. Check the matching pins, screws or other parts against the new spacing.
+
+Try the distinction on the [two-hole practice bracket](../../README.md#practice-lengthen-a-bracket-without-changing-its-screw-holes). Reopen the original 60 mm STL for each edit, choose X, and enter `-4` in **Change by**:
+
+| Band (mm) | Expected length (mm) | Expected hole diameter (mm) | Expected center spacing (mm) |
+| --- | ---: | ---: | ---: |
+| 51–57 | 56 | 6 | 40 |
+| 20–30 | 56 | 6 | 36 |
+
+These are calculated expectations for the documented practice mesh and the section edit, not new measured exports. Reopen each downloaded STL in the slicer to verify the result. If no suitable band exists, try the manual cut-and-join method or a more selective mesh edit. Do not scale all the matching pins to compensate for a change in hole spacing.
+
 ## Fit the mounting holes to an existing spacing
 
 Use **Set hole spacing** when you know the distance between the screw centers that the part needs to fit. This changes the section length by the difference between the two measurements.
