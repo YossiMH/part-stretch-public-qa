@@ -28,4 +28,19 @@ These are digital geometry checks on the original mesh using the November 27 edi
 
 If you want to do this without Part Stretch, the original forum thread describes cutting the model, lengthening a plain section, and joining the pieces. The [mounting-hole guide](https://part-stretch-free.pages.dev/resize-stl-keep-holes) also describes a free manual Blender method.
 
+## Change one hole's diameter
+
+The original question also asked about enlarging or reducing an existing hole. Part Stretch changes a band across the model; it does not independently resize a hole. Use a separate edit after changing the bracket length.
+
+**To enlarge a straight, round through-hole for printing in Bambu Studio:**
+
+1. Work in a copy of the print project. Import the lengthened STL if you changed the bracket length first.
+2. Right-click the object and add a negative cylinder. Set its two diameter dimensions to the desired hole diameter, rotate it so its axis follows the existing hole, and center it on that hole. Make it extend beyond both faces of the bracket. Check from more than one direction that it does not cut a neighboring feature or the brace.
+3. Slice and inspect the layers through the hole. The negative cylinder removes material during slicing; save the print project if that is all you need.
+4. If you need an edited STL rather than just a print project, make the cylinder a normal part of the same object and use the toolbar Boolean tool's Difference operation to subtract it from the bracket. For Bambu Studio 2.9.1.70, see the [maintainer's November 2026 explanation](https://github.com/bambulab/BambuStudio/issues/12978): the right-click Boolean operation defaults to Union, and the toolbar tool lets you select the operation. Export the resulting mesh as STL, reopen it and check that only the intended hole changed. Do not assume a negative modifier alone was included in an exported STL.
+
+**To make a hole smaller:** Removing material will not make the opening smaller. If you have the original CAD design, change the hole dimension there. Otherwise, a mesh editor such as Blender can join a solid plug that overlaps the surrounding material to fill the old hole, then subtract a smaller centered cylinder. Use [Boolean Union and Difference](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/booleans.html) on closed meshes. Inspect the result for internal or overlapping faces, check the new hole diameter and wall thickness, and export only the resulting bracket. This approach is for a simple through-hole; countersinks, threads and other shaped holes need a more specific edit.
+
+These are documented editing methods, not additional tests of the original bracket. Check the resulting mesh and print fit before relying on the changed part.
+
 Have another bracket or an STL with a similar problem? [Try the editor](https://part-stretch-free.pages.dev/) and [tell us what you measured](https://github.com/YossiMH/part-stretch-public-qa/issues/1). Please do not attach private models or personal information to the public issue.
