@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 332" role="img" aria-labelledby="title desc">
+<title id="title">Cross-section of original and edited card box</title>
+<desc id="desc">At the left a 70 millimeter long and 25 millimeter high box has two 2 millimeter inward tabs. A vertical striped band from X 20 to 50 and a horizontal striped band from Z 8 to 16 show where to lengthen and raise the box. At the right the length is 82 and height is 35 millimeters, with tabs unchanged.</desc>
+<defs>
+<pattern id="x" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#b77625" stroke-width="1.5"/></pattern>
+<pattern id="z" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 0L8 8" stroke="#257091" stroke-width="1.5"/></pattern>
+</defs>
+<rect width="760" height="332" rx="12" fill="#fff"/>
+<g font-family="sans-serif" font-size="15" fill="#202932">
+<text x="42" y="29" font-weight="bold">Original — 70 × 45 × 25 mm</text>
+<text x="400" y="29" font-weight="bold">Edited — 82 × 45 × 35 mm</text>
+<g transform="translate(42 238) scale(3.7 -3.7)">
+<path d="M0 0H70V25H68V24H66V22H68V2H2V22H4V24H2V25H0Z" fill="#dce1e4" stroke="#26323a" stroke-width=".45"/>
+<path d="M20 -3H50V28H20Z" fill="#ffda9e" opacity=".55"/><path d="M20 -3H50V28H20Z" fill="url(#x)" stroke="#b77625" stroke-width=".38" stroke-dasharray="1.5 1"/>
+<path d="M-3 8H73V16H-3Z" fill="#bee4f4" opacity=".45"/><path d="M-3 8H73V16H-3Z" fill="url(#z)" stroke="#257091" stroke-width=".38" stroke-dasharray="1.5 1"/>
+</g>
+<g transform="translate(400 238) scale(3.7 -3.7)">
+<path d="M0 0H82V35H80V34H78V32H80V2H2V32H4V34H2V35H0Z" fill="#dce1e4" stroke="#26323a" stroke-width=".45"/>
+<path d="M20 -3H62V38H20Z" fill="#ffda9e" opacity=".55"/><path d="M20 -3H62V38H20Z" fill="url(#x)" stroke="#b77625" stroke-width=".38" stroke-dasharray="1.5 1"/>
+<path d="M-3 8H85V26H-3Z" fill="#bee4f4" opacity=".45"/><path d="M-3 8H85V26H-3Z" fill="url(#z)" stroke="#257091" stroke-width=".38" stroke-dasharray="1.5 1"/>
+</g>
+<text x="45" y="111">Tabs</text><path d="M68 115L53 151" stroke="#26323a" fill="none"/>
+<text x="403" y="76">Same tab dimensions</text><path d="M455 80L411 114" stroke="#26323a" fill="none"/>
+<path d="M42 256H301M42 251V261M301 251V261M400 256H703M400 251V261M703 251V261" stroke="#26323a"/>
+<text x="171" y="276" text-anchor="middle">70 mm</text><text x="552" y="276" text-anchor="middle">82 mm</text>
+<rect x="42" y="293" width="18" height="12" fill="#ffda9e" stroke="#b77625"/><text x="68" y="304">Length: X = 20–50 mm, +12 mm</text>
+<rect x="400" y="293" width="18" height="12" fill="#bee4f4" stroke="#257091"/><text x="426" y="304">Height: Z = 8–16 mm, +10 mm</text>
+<text x="42" y="321" font-size="11">Cross-section through the middle of the two tabs; both views use the same scale.</text>
+</g></svg>
