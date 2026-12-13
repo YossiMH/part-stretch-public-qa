@@ -28,6 +28,8 @@ If the file includes other objects, [separate the intended object first](qa/exam
 - If your file is a 3MF, OBJ, ZIP or sliced print file, first obtain the original geometry and export an STL. [See the steps for a 3MF project](qa/examples/3mf-to-stretched-stl.md#export-the-one-object-you-want-to-change). Renaming the file to `.stl` will not convert it.
 - If an STL fails to load, try opening the same file in your slicer. If it opens there, export the intended object as a new STL and try that copy. If the editor still fails, try **Try the example** on the opening page to see whether the problem also affects the built-in model. The example is only a diagnostic; you do not need to complete it before working on your own part.
 
+[Find the editor's error message and what to try next](qa/examples/first-file-help.md).
+
 If you're still stuck, [email a short description](mailto:part-stretch@eager-olive.primitive.email?subject=Part%20Stretch%20file%20opening%20problem&body=What%20kind%20of%20file%20I%20tried%20to%20open%3A%0AWhat%20happened%20or%20what%20the%20error%20said%3A%0ADid%20the%20built-in%20example%20open%20%28if%20tried%29%3A%0A) or [reply here](https://github.com/YossiMH/part-stretch-public-qa/issues/1). You can omit the model and filename. A failed attempt to open your own STL is useful feedback too.
 
 Everything crossing the band changes, even if it belongs to another part of the model. You can also use [the free manual Blender method](https://part-stretch-free.pages.dev/resize-stl-keep-holes) if you need more control.
