@@ -6,6 +6,8 @@
 
 The diagram shows which kind of edit Part Stretch is for: the straight middle grows by 12 mm, while the shaped ends keep their dimensions. If a feature you need to preserve crosses the selected band, choose a different band or use a more selective edit.
 
+[Browse the nine original STL practice models and their exact editing instructions](qa/examples/practice-models.md).
+
 ## Try it on your own part
 
 1. [Open Part Stretch](https://part-stretch-free.pages.dev/) and select **Choose a file** to open a copy of your own STL. If you have a 3MF instead, [export the intended object from your slicer first](qa/examples/3mf-to-stretched-stl.md#export-the-one-object-you-want-to-change). Compare the editor's **Original size** with the dimensions you expect.
