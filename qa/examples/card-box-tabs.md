@@ -40,6 +40,14 @@ On December 11, 2026, the original STL was opened with the native C17 geometry f
 
 This is a native geometry check; it does not establish browser interaction, printed fit, clip flexibility, strength or clearances for your own model. The [small Python generator](card-box-tabs.py) reproduces the two provided synthetic reference files without an external package. The reference is generated directly from dimensions, not exported by Part Stretch.
 
+## If you use Creality Print 7.3
+
+If you still have the original STL, open that file in Part Stretch rather than the sliced G-code. Download the edited STL under a new name. In Creality Print, return to Prepare and use **Import Model** to load the edited STL. Creality's [7.3 printing guide](https://wiki.creality.com/en/k3-flagship-series/k3/print-with-creality-print) documents this import step.
+
+Compare the new box and its original at 100% scale before slicing. For a taller box, check the lid opening, the clips and the floor. For a longer box, check the lid length and the distance between the clips as well as their dimensions. Keep the original project so you can restore its printer and material settings. An STL does not carry those settings.
+
+If you only have a project file, first obtain a separate STL for the box; do not export G-code. We have not verified the individual-object STL export menu in Creality Print 7.3. If the original model is available, downloading its STL again avoids that step. The same geometry checks apply regardless of slicer.
+
 ## Check your actual lid
 
 For a height-only change, keep the entire rim and any lid features outside the band. A horizontal length change moves the tabs apart even if each tab keeps its dimensions. A separate matching lid may need the same dimensional change; measure its mating geometry rather than scaling the entire lid. If a tab, hinge, latch or other feature crosses the band, it changes too. If there is no clear band, use a more selective CAD or mesh edit. The [free Blender method](https://part-stretch-free.pages.dev/resize-stl-keep-holes) shows another way to move sections.
