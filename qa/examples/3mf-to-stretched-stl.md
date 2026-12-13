@@ -99,6 +99,31 @@ For comparison, [download the calculated target STL](https://github.com/YossiMH/
 
 You can also cut and resize each plain section separately in a mesh editor; see the [free Blender method](https://part-stretch-free.pages.dev/spacer). Check the actual mating parts before printing.
 
+### When the target spacings are different
+
+You don't have to divide the overall length change equally. Suppose the first mounting feature must stay fixed and the middle and far features must match two mounting points on another part. Measure the original and desired center-to-center spacing for each adjacent pair along the stretch axis. Subtract the original spacing from the desired spacing to find the change for the band **between that pair**.
+
+For the same 100 mm practice rail above, suppose the two original spacings are 45 mm each, but the new mounting points are 48 mm and 58 mm apart, respectively. With the first feature anchored, add 3 mm in the first gap and 13 mm in the second. After applying the first change, the original 70–80 mm second band has moved to 73–83 mm. Use those new positions for the second edit, and anchor the start again.
+
+| Measurement along Z (mm) | Original | Desired after both edits |
+| --- | ---: | ---: |
+| First feature center | 5 | 5 |
+| Middle feature center | 50 | 53 |
+| Far feature center | 95 | 111 |
+| First-to-middle spacing | 45 | 48 |
+| Middle-to-far spacing | 45 | 58 |
+| Overall length | 100 | 116 |
+
+These are calculated targets, not measured exports for this particular pair of changes. The 16 mm increase is the sum of the two spacing increases. If the overall target length is different, there must also be a change outside the first-to-last feature span, or the desired dimensions are incompatible with preserving the rest of the geometry. Do not use a single uniform scale factor to force all three measurements to match.
+
+### Stretching a band is different from extruding a cut face
+
+For a straight section with the same cross-section throughout the band, stretching can give the same shape as inserting a length of that cross-section. On a taper, however, Part Stretch lengthens the taper itself; it doesn't insert a straight extension of one particular cross-section. On a rib, countersink or thread crossing the band, it will change that feature too. If you need a true extrusion at a particular plane, use a cut-and-extrude operation in a mesh or CAD editor.
+
+If the job is to resize one part of a multipart 3MF project and move a separate upper part to sit against it, a slicer's object-positioning controls may be a better choice. Exporting the whole project as one STL loses its separate object identities and print settings. Instead, keep the original project, export only the part that needs a shape change, and position the edited part and the unchanged neighboring parts in the slicer. See [Return to the original print project](#return-to-the-original-print-project).
+
+The [PrusaSlicer feature discussion](https://github.com/prusa3d/PrusaSlicer/discussions/16018) describes both kinds of work. Its [proposed native cut-and-push implementation](https://github.com/prusa3d/PrusaSlicer/pull/14937) is open and unmerged as of December 12, 2026. Part Stretch is an external STL editor, not that implementation, and these instructions do not establish whether PrusaSlicer 3.x includes an equivalent feature.
+
 ## Fit the mounting holes to an existing spacing
 
 Use **Set hole spacing** when you know the distance between the screw centers that the part needs to fit. This changes the section length by the difference between the two measurements.
