@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 300" role="img" aria-labelledby="title desc">
+<title id="title">Lengthen both mount posts by 10 mm</title>
+<desc id="desc">Both models have a 4 mm base, two 6 mm holes and 38 mm horizontal spacing. The original 28 mm height becomes 38 mm when an 8 mm band in the straight posts becomes 18 mm.</desc>
+<rect width="620" height="300" fill="#fff"/>
+<g font-family="system-ui,sans-serif" fill="#182332" font-size="14">
+<text x="160" y="24" text-anchor="middle" font-weight="600">Original · 28 mm</text>
+<text x="460" y="24" text-anchor="middle" font-weight="600">Calculated target · 38 mm</text>
+<g fill="#e4eaf0" stroke="#526475" stroke-width="1.5">
+<rect x="40" y="234" width="240" height="16"/><rect x="60" y="138" width="48" height="96"/><rect x="212" y="138" width="48" height="96"/>
+<rect x="340" y="234" width="240" height="16"/><rect x="360" y="98" width="48" height="136"/><rect x="512" y="98" width="48" height="136"/>
+</g>
+<g fill="#c3eadc" stroke="#287d63" stroke-dasharray="4 3"><rect x="48" y="194" width="224" height="32" fill-opacity=".75"/><rect x="348" y="154" width="224" height="72" fill-opacity=".75"/></g>
+<g fill="#fff" stroke="#526475" stroke-width="1.5"><circle cx="84" cy="162" r="12"/><circle cx="236" cy="162" r="12"/><circle cx="384" cy="122" r="12"/><circle cx="536" cy="122" r="12"/></g>
+<g fill="#287d63" font-weight="600"><text x="160" y="214" text-anchor="middle">8 mm band</text><text x="460" y="194" text-anchor="middle">18 mm band</text></g>
+<g stroke="#526475" stroke-width="1" fill="none"><path d="M84 150V128H236V150"/><path d="M384 110V88H536V110"/></g>
+<text x="160" y="123" text-anchor="middle">38 mm between centers</text><text x="460" y="83" text-anchor="middle">38 mm between centers</text>
+<text x="160" y="271" text-anchor="middle">4 mm base · 6 mm holes</text><text x="460" y="271" text-anchor="middle">4 mm base · 6 mm holes</text>
+</g></svg>

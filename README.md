@@ -58,6 +58,8 @@ Running a 3D printing club or makerspace? [Share the short invitation with your 
 
 [Practice: make a card box taller or longer while preserving its retaining tabs](qa/examples/card-box-tabs.md).
 
+[Practice: lengthen two posts by 10 mm without changing their holes or base](qa/examples/two-post-mount.md).
+
 [Practice: shorten a 250 mm rail to 240 mm while retaining the original peg-hole spacing, or move the openings closer together](qa/examples/3mf-to-stretched-stl.md#shorten-a-part-without-losing-the-fit).
 
 [Practice: add 20 mm across two gaps while keeping three mounting pads and their holes unchanged](qa/examples/3mf-to-stretched-stl.md#distribute-a-length-change-across-two-clear-sections).
