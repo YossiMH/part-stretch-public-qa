@@ -56,17 +56,24 @@ For a longer practice part with the exact 250-to-240 mm change, use these synthe
 - [Download the 240 mm reference with unchanged peg spacing](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/shelf-shortening-fixed-spacing.stl).
 - [Download the 240 mm reference with the peg openings 10 mm closer together](https://github.com/YossiMH/part-stretch-public-qa/raw/refs/heads/main/qa/examples/shelf-shortening-closer-spacing.stl).
 
-Open the original in [Part Stretch](https://part-stretch-free.pages.dev/). It should measure 250 × 20 × 4 mm. Choose X, **Enter exact positions**, and enter −10 mm in **Change by**. Use **Drop an Anchor** and **Keep start end fixed**. Try the first band below, download the result and check it in the slicer. Reopen the original file before trying the second band.
+Open the [free editor](https://part-stretch-free.pages.dev/) and choose the original 250 mm rail. Its size should read **250 × 20 × 4 mm**. The two openings start 140 mm apart. If the pins on the mating part are fixed, try the first edit.
 
-| Band (mm) | Overall length (mm) | Peg opening (mm) | Center spacing (mm) |
+1. Click **Choose stretch region** and select **Across (X)**. Then click **Enter exact positions**.
+2. For fixed pins, set **End** to `225` first, then **Start** to `195`. For closer pins, reopen the original and set **Start** to `80`, then **End** to `110`.
+3. Enter `-10` in **Change by**. Choose **Drop an Anchor** and then **Keep start end fixed**. The editor should show **240 × 20 × 4 mm** and a **20 mm** section length.
+4. Choose **Download model**. Open the result in your slicer at 100% scale. From above, measure the width of each opening and the distance from the left edge of one opening to the left edge of the other. Both openings have the same width, so this distance equals their center spacing.
+
+![Both edits shorten a 250 mm rail to 240 mm. The second opening stays at 175 mm when the band is beyond the openings and moves to 165 mm when the band is between them.](shelf-shortening.svg)
+
+| X band on the original (mm) | Overall length (mm) | Peg opening (mm) | Center spacing (mm) |
 | --- | ---: | --- | ---: |
 | Original | 250 | 6 × 6 | 140 |
 | 195–225 (after both openings) | 240 | 6 × 6 | 140 |
 | 80–110 (between the openings) | 240 | 6 × 6 | 130 |
 
-Each 30 mm band becomes 20 mm. The first opening stays centered at X = 35 mm; the second stays at X = 175 mm in the first edit and moves to X = 165 mm in the second. If the mating pins cannot move, the first edit is the relevant one. If the shortened part needs the pins closer together, the second edit is the relevant one. Measure your actual part rather than copying these example coordinates.
+We tried both edits in the live editor. We also ran those same settings through its export code in memory and read the resulting STL coordinates separately. In both files the first opening stayed centered at X = 35 mm. The second stayed at X = 175 mm in the first file and moved to X = 165 mm in the second. Each output matched all 164 triangles of its corresponding reference STL linked above. The [OpenSCAD source](shelf-shortening.scad) defines the three shapes. We used the practice rail and did not print either result.
 
-The reference meshes were constructed directly from the stated dimensions and checked for closed, consistently oriented triangle edges and the expected volume. A separate coordinate mapping of the original rail produced exactly the same triangle coordinates in both references. They are calculated reference models, not editor exports or physical print tests. The [OpenSCAD source](shelf-shortening.scad) describes the three shapes.
+For your own part, find a clear span wider than the amount you need to remove. The example coordinates apply only to this rail. If you try the edit, [tell us what you measured or where you got stuck](mailto:part-stretch@eager-olive.primitive.email?subject=Part%20Stretch%20rail%20edit). You can leave out the file.
 
 ### Distribute a length change across two clear sections
 

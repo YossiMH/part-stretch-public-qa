@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 474" width="720" height="474" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" fill="#172f3c">
+  <title id="title">Where to remove 10 mm from a 250 mm rail</title>
+  <desc id="desc">All three rails share a fixed left edge. Shortening the band beyond both openings keeps their centers 140 mm apart. Shortening the middle brings them to 130 mm apart. The openings remain 6 mm square.</desc>
+  <defs>
+    <pattern id="stripes" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0 V3.4" stroke="#ab651c" stroke-width=".7"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="474" rx="9" fill="#fff"/>
+  <g transform="translate(40 38)">
+    <text y="0" font-size="21" font-weight="700">1  Original rail</text>
+    <text x="640" y="0" font-size="21" font-weight="700" text-anchor="end">250 mm</text>
+    <g transform="translate(0 16) scale(2.56)">
+      <rect width="250" height="20" fill="#e7eef1" stroke="#273f4c" stroke-width=".8"/>
+      <g fill="#fff" stroke="#153e4a" stroke-width=".95">
+        <rect x="32" y="7" width="6" height="6"/>
+        <rect x="172" y="7" width="6" height="6"/>
+      </g>
+      <path d="M35 14 V28 M175 14 V28" stroke="#246b70" stroke-width=".65"/>
+      <path d="M35 26 H175" stroke="#246b70" stroke-width=".75"/>
+    </g>
+    <rect x="216.8" y="71" width="104" height="25" fill="#fff"/>
+    <text x="268.8" y="90" font-size="20" font-weight="700" text-anchor="middle" fill="#12595c">140 mm</text>
+  </g>
+  <g transform="translate(40 174)">
+    <text y="0" font-size="21" font-weight="700">2  Shorten beyond both openings</text>
+    <text x="640" y="0" font-size="21" font-weight="700" text-anchor="end">240 mm</text>
+    <g transform="translate(0 16) scale(2.56)">
+      <rect width="240" height="20" fill="#e7eef1" stroke="#273f4c" stroke-width=".8"/>
+      <rect x="195" y=".4" width="20" height="19.2" fill="#ffdea0"/>
+      <rect x="195" y=".4" width="20" height="19.2" fill="url(#stripes)"/>
+      <path d="M195 -2 v24 M215 -2 v24" stroke="#9b5412" stroke-width=".8"/>
+      <g fill="#fff" stroke="#153e4a" stroke-width=".95">
+        <rect x="32" y="7" width="6" height="6"/>
+        <rect x="172" y="7" width="6" height="6"/>
+      </g>
+      <path d="M35 14 V28 M175 14 V28" stroke="#246b70" stroke-width=".65"/>
+      <path d="M35 26 H175" stroke="#246b70" stroke-width=".75"/>
+    </g>
+    <rect x="216.8" y="71" width="104" height="25" fill="#fff"/>
+    <text x="268.8" y="90" font-size="20" font-weight="700" text-anchor="middle" fill="#12595c">140 mm</text>
+  </g>
+  <g transform="translate(40 310)">
+    <text y="0" font-size="21" font-weight="700">3  Shorten between the openings</text>
+    <text x="640" y="0" font-size="21" font-weight="700" text-anchor="end">240 mm</text>
+    <g transform="translate(0 16) scale(2.56)">
+      <rect width="240" height="20" fill="#e7eef1" stroke="#273f4c" stroke-width=".8"/>
+      <rect x="80" y=".4" width="20" height="19.2" fill="#ffdea0"/>
+      <rect x="80" y=".4" width="20" height="19.2" fill="url(#stripes)"/>
+      <path d="M80 -2 v24 M100 -2 v24" stroke="#9b5412" stroke-width=".8"/>
+      <g fill="#fff" stroke="#153e4a" stroke-width=".95">
+        <rect x="32" y="7" width="6" height="6"/>
+        <rect x="162" y="7" width="6" height="6"/>
+      </g>
+      <path d="M35 14 V28 M165 14 V28" stroke="#246b70" stroke-width=".65"/>
+      <path d="M35 26 H165" stroke="#246b70" stroke-width=".75"/>
+    </g>
+    <rect x="204.0" y="71" width="104" height="25" fill="#fff"/>
+    <text x="256.0" y="90" font-size="20" font-weight="700" text-anchor="middle" fill="#12595c">130 mm</text>
+  </g>
+  <path d="M40 422 H680" stroke="#c9d6d9"/>
+  <rect x="40" y="440" width="25" height="16" fill="#ffdea0" stroke="#9b5412"/>
+  <text x="76" y="454" font-size="18">Edited band</text>
+  <path d="M249 441 v14 m0 -7 h35 m0 -7 v14" stroke="#246b70" stroke-width="1.8"/>
+  <text x="295" y="454" font-size="18">Distance between centers</text>
+</svg>
